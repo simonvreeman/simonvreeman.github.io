@@ -294,12 +294,13 @@ dt, summary {
   "url": "https://vreeman.com/",
   "name": "Vreeman.com",
   "alternateName": "Simon Vreeman",
+  "inLanguage": "en",
   "headline": "Simon Vreeman - Growth & Technical Marketing Advisor",
   "about": "The personal website of Simon Vreeman. Growth & Technical Marketing Advisor.",
   "author": {
     "@context": "http://schema.org",
     "@type": "Person",
-    "@id": "#person",
+    "@id": "https://vreeman.com/#person",
     "name": "Simon Vreeman",
     "givenName": "Simon",
     "familyName": "Vreeman",
@@ -311,9 +312,9 @@ dt, summary {
     },
     "address": {
       "@type": "PostalAddress",
-      "@id": "#homeLocation",
+      "@id": "https://vreeman.com/#homeLocation",
       "addressLocality": "Amsterdam",
-      "addressCountry": "the Netherlands"
+      "addressCountry": "NL"
     },
     "birthDate": "1990-09-01",
     "birthPlace": {
@@ -321,21 +322,28 @@ dt, summary {
       "name": "Deventer"
     },
     "homeLocation": {
-      "@id": "#homeLocation"
+      "@id": "https://vreeman.com/#homeLocation"
     },
     "image": {
       "@context": "http://schema.org",
       "@type": "ImageObject",
-      "@id": "#image",
+      "@id": "https://vreeman.com/#image",
       "author": {
-        "@id": "#person"
+        "@id": "https://vreeman.com/#person"
       },
       "contentUrl": "https://vreeman.com/img/simon-vreeman-2.jpg",
-      "name": "A profile picture of Simon Vreeman"
+      "name": "A profile picture of Simon Vreeman",
+      "width": 1536,
+      "height": 2048,
+      "encodingFormat": "image/jpeg",
+      "creditText": "Simon Vreeman",
+      "copyrightNotice": "© Simon Vreeman",
+      "copyrightHolder": {
+        "@id": "https://vreeman.com/#person"
+      }
     },
     "gender": {
-      "@type": "GenderType",
-      "name": "male"
+      "@id": "http://schema.org/Male"
     },
     "nationality": {
       "@type": "Country",
@@ -366,28 +374,35 @@ dt, summary {
         "@type": "Service",
         "name": "Web Analytics",
         "sameAs": "https://www.wikidata.org/wiki/Q10719477",
-        "isRelatedTo": [{
-          "@id": "#google-analytics"
-        },
-        {
-          "@id": "#google-tag-manager"
-        }]
+        "isRelatedTo": [
+          {
+            "@id": "https://vreeman.com/#google-analytics"
+          },
+          {
+            "@id": "https://vreeman.com/#google-tag-manager"
+          }
+        ]
+      },
+      {
+        "@type": "Thing",
+        "name": "Artificial Intelligence",
+        "alternateName": "AI",
+        "sameAs": "https://www.wikidata.org/wiki/Q11660"
       },
       {
         "@type": "Product",
-        "@id": "#google-analytics",
+        "@id": "https://vreeman.com/#google-analytics",
         "name": "Google Analytics",
         "alternateName": "GA4",
         "sameAs": "https://www.wikidata.org/wiki/Q220577"
       },
       {
         "@type": "Product",
-        "@id": "#google-tag-manager",
+        "@id": "https://vreeman.com/#google-tag-manager",
         "name": "Google Tag Manager",
         "alternateName": "GTM",
         "sameAs": "https://www.wikidata.org/wiki/Q11775280"
       }
-
     ],
     "makesOffer": {
       "@type": "Offer",
@@ -444,7 +459,7 @@ dt, summary {
       {
         "@type": "Organization",
         "additionalType": "BikeStore",
-        "@id": "#vanmoof",
+        "@id": "https://vreeman.com/#vanmoof",
         "name": "VanMoof",
         "url": "https://www.vanmoof.com",
         "email": "info@vanmoof.com",
@@ -481,7 +496,6 @@ dt, summary {
         "sameAs": [
           "https://www.facebook.com/thenextweb",
           "https://twitter.com/TheNextWeb",
-          "https://plus.google.com/+thenextweb",
           "https://www.wikidata.org/wiki/Q2913725"
         ],
         "logo": "https://vreeman.com/img/tnw.png"
@@ -498,45 +512,344 @@ dt, summary {
           "https://g.co/kg/m/0gkxmnj",
           "https://www.valk.com/"
         ]
+      },
+      {
+        "@type": "Organization",
+        "@id": "https://vreeman.com/#online-dialogue",
+        "name": "Online Dialogue",
+        "url": "https://onlinedialogue.nl/"
+      }
+    ],
+    "hasCredential": {
+      "@type": "EducationalOccupationalCredential",
+      "name": "Master of Online Persuasion #7",
+      "description": "Graduated cum laude.",
+      "credentialCategory": "certificate",
+      "dateCreated": "2017",
+      "recognizedBy": {
+        "@id": "https://vreeman.com/#online-dialogue"
+      },
+      "url": "https://onlinedialogue.nl/nieuws/master-online-persuasion-7/",
+      "image": "https://vreeman.com/img/master-of-online-persuasion.jpg"
+    },
+    "performerIn": [
+      {
+        "@type": "Event",
+        "name": "Google Search Central Live Deep Dive Europe 2026",
+        "performer": {
+          "@id": "https://vreeman.com/#person"
+        },
+        "url": "https://developers.google.com/search/blog/2026/09/scl-dd-europe-2026-community-speakers?hl=en#simon-vreeman"
+      },
+      {
+        "@type": "Event",
+        "name": "SEO Benelux Meetup May 2025",
+        "performer": {
+          "@id": "https://vreeman.com/#person"
+        },
+        "location": {
+          "@type": "Place",
+          "name": "DPG Media, Amsterdam"
+        }
+      },
+      {
+        "@type": "Event",
+        "name": "Search 'n Stuff Antalya Conference 2024",
+        "performer": {
+          "@id": "https://vreeman.com/#person"
+        },
+        "location": {
+          "@type": "Place",
+          "name": "Antalya"
+        },
+        "recordedIn": {
+          "@type": "VideoObject",
+          "name": "Video of Simon Vreeman speaking at Search 'n Stuff Antalya Conference 2024",
+          "url": "https://www.youtube.com/watch?v=xqiqN_O1A4Y"
+        }
+      },
+      {
+        "@type": "Event",
+        "name": "Conversion Hotel Unconference 2021, 2022",
+        "performer": {
+          "@id": "https://vreeman.com/#person"
+        }
+      },
+      {
+        "@type": "Event",
+        "name": "Guest lecture at Amsterdam University of Applied Sciences (HvA)",
+        "performer": {
+          "@id": "https://vreeman.com/#person"
+        },
+        "location": {
+          "@type": "Place",
+          "name": "Amsterdam University of Applied Sciences (HvA)"
+        }
+      },
+      {
+        "@type": "Event",
+        "name": "Emerce Digital Marketing Live 2020",
+        "performer": {
+          "@id": "https://vreeman.com/#person"
+        },
+        "location": {
+          "@type": "Place",
+          "name": "Amsterdam, the Netherlands"
+        },
+        "recordedIn": {
+          "@type": "VideoObject",
+          "name": "Video of Simon Vreeman speaking at Emerce Digital Marketing Live 2020",
+          "url": "https://vimeo.com/473605473"
+        }
+      },
+      {
+        "@type": "Event",
+        "name": "Search Y Paris 2020",
+        "performer": {
+          "@id": "https://vreeman.com/#person"
+        },
+        "location": {
+          "@type": "Place",
+          "name": "Paris, France"
+        },
+        "recordedIn": {
+          "@type": "VideoObject",
+          "name": "Video of Simon Vreeman speaking at Search Y Paris 2020",
+          "url": "https://www.youtube.com/watch?v=r9hwvz-aXt0"
+        }
+      },
+      {
+        "@type": "Event",
+        "name": "MIE 2020",
+        "performer": {
+          "@id": "https://vreeman.com/#person"
+        },
+        "location": {
+          "@type": "Place",
+          "name": "Utrecht, the Netherlands"
+        }
+      },
+      {
+        "@type": "Event",
+        "name": "Friends of Search 2020",
+        "performer": {
+          "@id": "https://vreeman.com/#person"
+        },
+        "location": {
+          "@type": "Place",
+          "name": "Amsterdam, the Netherlands"
+        }
+      },
+      {
+        "@type": "Event",
+        "name": "Webwinkel Vakdagen 2020",
+        "performer": {
+          "@id": "https://vreeman.com/#person"
+        },
+        "location": {
+          "@type": "Place",
+          "name": "Utrecht, the Netherlands"
+        }
+      },
+      {
+        "@type": "Event",
+        "name": "Emerce Performance 2019",
+        "performer": {
+          "@id": "https://vreeman.com/#person"
+        },
+        "location": {
+          "@type": "Place",
+          "name": "Amsterdam, the Netherlands"
+        }
+      },
+      {
+        "@type": "Event",
+        "name": "MeasureCamp Bucharest 2019",
+        "performer": {
+          "@id": "https://vreeman.com/#person"
+        },
+        "location": {
+          "@type": "Place",
+          "name": "Bucharest"
+        }
+      },
+      {
+        "@type": "Event",
+        "name": "MeasureCamp Amsterdam 2026, 2019, 2018, 2016",
+        "performer": {
+          "@id": "https://vreeman.com/#person"
+        },
+        "location": {
+          "@type": "Place",
+          "name": "Amsterdam"
+        }
+      },
+      {
+        "@type": "Event",
+        "name": "e-Commerce Conference 2019",
+        "performer": {
+          "@id": "https://vreeman.com/#person"
+        },
+        "location": {
+          "@type": "Place",
+          "name": "Athens, Greece"
+        }
+      },
+      {
+        "@type": "Event",
+        "name": "MeasureCamp London 2019, 2018 & 2017",
+        "performer": {
+          "@id": "https://vreeman.com/#person"
+        },
+        "location": {
+          "@type": "Place",
+          "name": "London"
+        }
+      }
+    ],
+    "subjectOf": [
+      {
+        "@type": "PodcastEpisode",
+        "name": "SEO Cast live at BrightonSEO October 2026: Simon Vreeman over waarom elke SEO-specialist ook aan CRO doet (of zou moeten doen)",
+        "url": "https://www.youtube.com/watch?v=QndYlDSB5Gs",
+        "inLanguage": "nl"
+      },
+      {
+        "@type": "PodcastEpisode",
+        "name": "TechSEO Podcast with Dan Taylor: Technical SEO + CRO = ❤️",
+        "url": "https://www.youtube.com/watch?v=sNZ76agWnqg",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "PodcastEpisode",
+        "name": "The Data to Value Show with Rick Dronkers - Freelancing, (Big) Agencies, Cloudflare Magic & AI Tips",
+        "url": "https://www.datatovalue.show/e002",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "PodcastEpisode",
+        "name": "Data-gedreven Marketing: BigQuery, GA4 en Server-Side Tracking - Casual Catch-up met Simon Vreeman en Roy Huiskes",
+        "url": "https://www.chapter42.com/data-gedreven-marketing-bigquery-ga4-en-server-side-tracking-casual-catch-up-met-simon-vreeman/",
+        "inLanguage": "nl"
+      },
+      {
+        "@type": "PodcastEpisode",
+        "name": "Inbound4Cast @ BrightonSEO - Met Jerrel Arkes en Jeroen Stikkelorum over SEO en AI",
+        "url": "https://jerrelarkes.nl/nl/podcasts/simon-vreeman-ai-seo-brightonseo-2024/",
+        "inLanguage": "nl"
+      },
+      {
+        "@type": "PodcastEpisode",
+        "name": "SEO Podcast: Over AI, CRO, data en de combinatie met SEO",
+        "url": "https://app.springcast.fm/12694/simon-vreeman-over-cro-data-en-de-combinatie-met-seo",
+        "inLanguage": "nl"
+      },
+      {
+        "@type": "Article",
+        "name": "How to recover lost Android-based (direct / none) traffic in Google Analytics",
+        "url": "https://onlinemarkethink.com/recover-direct-traffic-google-analytics-full-referrer/",
+        "contributor": {
+          "@id": "https://vreeman.com/#person"
+        },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "PodcastEpisode",
+        "name": "Life after GDPR Podcast: Google Analytics in the EU with Steen Rasmussen, Petri Mertanen, Rick Dronkers, & Simon Vreeman",
+        "url": "https://lifeaftergdpr.eu/episode-007/",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "PodcastEpisode",
+        "name": "Red Panda Works Podcast: About CRO and B2B Marketing with Jordi Bron",
+        "url": "https://www.redpandapodcast.nl/conversion-rate-optimalization-met-simon-vreeman-38-growth-deep-dive-podcast/",
+        "inLanguage": "nl"
+      },
+      {
+        "@type": "PodcastEpisode",
+        "name": "CRO.Café podcast: At Conversion Hotel 2021",
+        "url": "https://www.cro.cafe/podcast/cro-and-seo-are-dead",
+        "inLanguage": "en"
+      },
+      {
+        "@type": "NewsArticle",
+        "name": "Emerce Digital Marketing Live: VanMoof streeft naar maximale conversie tegen lage kosten",
+        "url": "https://www.emerce.nl/nieuws/dml-vanmoof-streeft-maximale-conversie-tegen-lage-kosten",
+        "inLanguage": "nl"
+      },
+      {
+        "@type": "PodcastEpisode",
+        "name": "CRO.Café podcast: Growth marketing bij VanMoof",
+        "url": "https://nl.cro.cafe/podcast/growth-marketing-bij-vanmoof",
+        "inLanguage": "nl"
+      },
+      {
+        "@type": "PodcastEpisode",
+        "name": "CRO.Café podcast: Blijven we haken op data verzamelen of gaan we door naar \"the next step\"?",
+        "url": "https://www.cro.cafe/podcast/blijven-we-haken-op-data-verzamelen-of-gaan-we-door-naar-the-next-step",
+        "inLanguage": "nl"
+      },
+      {
+        "@type": "PodcastEpisode",
+        "name": "CRO.Café Live: COVID-19 impact",
+        "url": "https://www.cro.cafe/podcast/cro-cafe-live-covid-19-impact"
+      },
+      {
+        "@type": "NewsArticle",
+        "name": "Facebook’s Next Privacy Challenge: Less Data to Target Ads",
+        "url": "https://www.wsj.com/articles/facebooks-next-privacy-challenge-less-data-to-target-ads-1532943001",
+        "publisher": {
+          "@type": "Organization",
+          "name": "The Wall Street Journal"
+        },
+        "inLanguage": "en"
+      },
+      {
+        "@type": "Article",
+        "name": "Marketing the TNW Way: A/B Testing with Google Tag Manager",
+        "url": "https://thenextweb.com/voice/2016/03/03/marketing-the-tnw-way-9-ab-testing-with-google-tag-manager/",
+        "inLanguage": "en"
       }
     ]
   },
   "creator": {
-    "@id": "#person"
+    "@id": "https://vreeman.com/#person"
   },
   "publisher": {
-    "@id": "#person"
+    "@id": "https://vreeman.com/#person"
   },
-  "license": "https://opensource.org/licenses/MIT",
+  "license": "https://creativecommons.org/licenses/by/4.0/",
   "mainEntityOfPage": {
     "@context": "http://schema.org",
-    "@type": "WebPage",
-    "additionalType": "AboutPage",
+    "@type": [
+      "ProfilePage",
+      "AboutPage"
+    ],
     "description": "The personal website of Simon Vreeman. Growth & Technical Marketing Advisor.",
     "headline": "Simon Vreeman - Growth & Technical Marketing Advisor",
     "inLanguage": "en",
     "name": "Simon Vreeman",
     "url": "https://vreeman.com/",
     "keywords": "Simon Vreeman, Simon, Vreeman, Marketing, Growth Marketing, Technical Marketing, CRO, SEO, Analytics, VanMoof, Fietsenwinkel.nl, The Next Web, Valk Exclusief",
-    "isPartOf":{
+    "isPartOf": {
       "@id": "https://vreeman.com/#website"
     },
     "mainEntity": {
-      "@id": "#person"
+      "@id": "https://vreeman.com/#person"
     },
     "author": {
-      "@id": "#person"
+      "@id": "https://vreeman.com/#person"
     },
     "reviewedBy": {
-      "@id": "#person"
+      "@id": "https://vreeman.com/#person"
     },
     "creator": {
-      "@id": "#person"
+      "@id": "https://vreeman.com/#person"
     },
     "primaryImageOfPage": {
-      "@id": "#image"
+      "@id": "https://vreeman.com/#image"
     },
-    "license": "https://opensource.org/licenses/MIT",
+    "license": "https://creativecommons.org/licenses/by/4.0/",
     "breadcrumb": {
       "@context": "http://schema.org",
       "@type": "BreadcrumbList",
@@ -583,8 +896,47 @@ dt, summary {
         "/html/body/main/p[1]",
         "/html/body/main/p[2]"
       ]
+    },
+    "dateModified": "2026-12-09"
+  },
+  "hasPart": [
+    {
+      "@type": "WebApplication",
+      "name": "Google Analytics 4 UTM Campaign URL Builder",
+      "url": "https://vreeman.com/utm",
+      "description": "Add UTM tags to a URL by filling in the UTM medium, source and campaign.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@id": "https://vreeman.com/#person"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "name": "Experiment Hypothesis Builder",
+      "url": "https://vreeman.com/hypothesis",
+      "description": "Create a good and solid hypothesis for your next experiment.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@id": "https://vreeman.com/#person"
+      }
+    },
+    {
+      "@type": "WebApplication",
+      "name": "Google Analytics Measurement Protocol Hit Builder",
+      "url": "https://vreeman.com/mp",
+      "description": "A proof of concept showing how to send hits to Google Analytics with the Measurement Protocol.",
+      "applicationCategory": "BusinessApplication",
+      "operatingSystem": "Any",
+      "isAccessibleForFree": true,
+      "creator": {
+        "@id": "https://vreeman.com/#person"
+      }
     }
-  }
+  ]
 }
 </script>
   </head>
