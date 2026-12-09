@@ -12,7 +12,7 @@
     # only) and "agent-skills" is not in the IANA registry, so RFC 8288 2.1.2 would want a URI here.
     # Kept as the bare token anyway: the token is what any client following that advice looks for,
     # and a conformant URI nothing searches for would be worse. Revisit if it is ever registered.
-    Link: <https://gtm.vreeman.com>; rel="preconnect"; crossorigin, <https://gtm.vreeman.com>; rel="dns-prefetch", <https://vreeman.com/schema.json>; rel="alternate"; type="application/ld+json", </llms.txt>; rel="describedby"; type="text/markdown", </.well-known/agent-skills/index.json>; rel="agent-skills"; type="application/json"
+    Link: <https://gtm.vreeman.com>; rel="preconnect"; crossorigin, <https://gtm.vreeman.com>; rel="dns-prefetch", </llms.txt>; rel="describedby"; type="text/markdown", </.well-known/agent-skills/index.json>; rel="agent-skills"; type="application/json"
 
 # Prevent your pages.dev deployments showing in search results
 https://:vreeman.pages.dev/*
