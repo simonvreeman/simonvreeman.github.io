@@ -1,5 +1,5 @@
 # Simon Vreeman
-> Vreeman.com is the personal website of Simon Vreeman. Simon Vreeman is a Growth & Technical Marketing Advisor. He optimize websites based on insights & data.
+> Vreeman.com is the personal website of Simon Vreeman. Simon Vreeman is the Tech Lead at PromptMarketing. He leads the technical side of AI search.
 
 ## Technical Marketing
 - [Homepage about Simon Vreeman](https://vreeman.com/)
