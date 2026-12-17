@@ -5,6 +5,7 @@
 <title>Get Drunk - Enivrez-vous - A poem by Charles Baudelaire</title>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="text-scale" content="scale">
 <meta name="color-scheme" content="light dark">
 <meta name="description" content="Read 'Get Drunk' (Enivrez-vous), a prose poem by Charles Baudelaire about escaping time through intoxication - with wine, poetry, or virtue.">
 <link rel="canonical" href="https://vreeman.com/drunk">
@@ -22,10 +23,21 @@
     font-size: 1.125rem;
     line-height: 1.8;
     text-align: start;
-    word-wrap: break-word;
+    overflow-wrap: break-word;
   }
   h1 {
     hyphens: manual;
+    text-wrap: balance;
+  }
+  p {
+    text-wrap: pretty;
+  }
+  audio {
+    width: 100%;
+  }
+  .author {
+    font-size: 1.17em;
+    font-weight: bold;
   }
 </style>
 <script type="application/ld+json">
@@ -63,10 +75,13 @@
 </script>
 </head>
 <body>
-  <h1>Get Drunk (<em>Enivrez-vous</em>)</h1>
+<main>
+  <h1>Get Drunk (<em lang="fr">Enivrez-vous</em>)</h1>
+  <audio controls preload="none" src="drunk.mp3" aria-label="Listen to Get Drunk"></audio>
   <p>One should always be drunk. That's the great thing; the only question. Not to feel the horrible burden of Time weighing on your shoulders and bowing you to the earth, you should be drunk without respite.</p>
   <p>Drunk with what? With wine, with poetry, or with virtue, as you please. But get drunk.</p>
   <p>And if, sometimes, you should happen to awake, on the stairs of a palace, on the green grass of a ditch, in the dreary solitude of your own room, and find that your drunkenness is ebbing or has vanished, ask the wind and the wave, ask star, bird, or clock, ask everything that flies, everything that moans, everything that flows, everything that sings, everything that speaks, ask them the Time; and the wind, the wave, the star, the bird and the clock will all reply: "It is Time to get drunk! If you are not to be the martyred slaves of Time, be perpetually drunk! With wine, with poetry, or with virtue, as you please."</p>
-  <h3>&mdash; Charles Baudelaire</h3>
-  <p>Le Spleen de Paris, a collection of 50 short prose poems by Charles Baudelaire which was posthumously published in 1869.</p>
+  <p class="author">&mdash; Charles Baudelaire</p>
+  <p><cite lang="fr">Le Spleen de Paris</cite>, a collection of 50 short prose poems by Charles Baudelaire which was posthumously published in 1869.</p>
+</main>
 </body></html>
