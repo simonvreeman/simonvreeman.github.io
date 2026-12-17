@@ -4,6 +4,7 @@
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="text-scale" content="scale">
     <link rel="preconnect" href="https://gtm.vreeman.com" crossorigin>
     <link rel="dns-prefetch" href="https://gtm.vreeman.com">
     <title>Invictus, a poem by William Ernest Henley</title>
@@ -29,13 +30,30 @@ body {
   max-width: 25em;
   text-align: center;
 }
-h1, h2 {
+h1, .author {
   margin: 0;
   font-weight: 300;
+  text-wrap: balance;
 }
-p {
+.author {
+  font-size: 1.5em;
+}
+audio {
+  display: block;
+  width: 100%;
+  margin: 1em 0;
+}
+.stanza {
   font-family: Georgia, serif;
   font-style: italic;
+  text-wrap: balance;
+}
+.stanza + .stanza {
+  margin-top: 3.618em;
+}
+.stanza span {
+  display: block;
+  margin: 1em 0;
 }
 small {
   font-family: BlinkMacSystemFont, -apple-system, "Segoe UI", system-ui, Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
@@ -102,28 +120,36 @@ ul {
   </head>
   <body>
     <noscript><iframe src="https://gtm.vreeman.com/ns.html?id=GTM-WKSDWK" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <main>
     <h1>Invictus</h1>
-    <h2>by William Ernest Henley</h2>
+    <p class="author">by William Ernest Henley</p>
+    <audio controls preload="none" src="invictus.mp3" aria-label="Listen to Invictus"></audio>
     <hr>
-    <p>Out of the night that covers me</p>
-    <p>Black as the pit from pole to pole,</p>
-    <p>I thank whatever gods may be</p>
-    <p>For my unconquerable soul.</p>
-    <br>
-    <p>In the fell clutch of circumstance,</p>
-    <p>I have not winced nor cried aloud.</p>
-    <p>Under the bludgeonings of chance</p>
-    <p>My head is bloody, but unbowed.</p>
-    <br>
-    <p>Beyond this place of wrath and tears</p>
-    <p>Looms but the Horror of the shade,</p>
-    <p>And yet the menace of the years</p>
-    <p>Finds, and shall find, me unafraid.</p>
-    <br>
-    <p>It matters not how strait the gate,</p>
-    <p>How charged with punishments the scroll,</p>
-    <p>I am the master of my fate</p>
-    <p>I am the captain of my soul.</p>
+    <p class="stanza">
+      <span>Out of the night that covers me</span>
+      <span>Black as the pit from pole to pole,</span>
+      <span>I thank whatever gods may be</span>
+      <span>For my unconquerable soul.</span>
+    </p>
+    <p class="stanza">
+      <span>In the fell clutch of circumstance,</span>
+      <span>I have not winced nor cried aloud.</span>
+      <span>Under the bludgeonings of chance</span>
+      <span>My head is bloody, but unbowed.</span>
+    </p>
+    <p class="stanza">
+      <span>Beyond this place of wrath and tears</span>
+      <span>Looms but the Horror of the shade,</span>
+      <span>And yet the menace of the years</span>
+      <span>Finds, and shall find, me unafraid.</span>
+    </p>
+    <p class="stanza">
+      <span>It matters not how strait the gate,</span>
+      <span>How charged with punishments the scroll,</span>
+      <span>I am the master of my fate</span>
+      <span>I am the captain of my soul.</span>
+    </p>
+    </main>
     <hr>
     <footer data-nosnippet>
       <ul>

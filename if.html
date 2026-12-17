@@ -4,6 +4,7 @@
     <meta charset="utf-8">
     <meta http-equiv="x-ua-compatible" content="ie=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="text-scale" content="scale">
     <link rel="preconnect" href="https://gtm.vreeman.com" crossorigin>
     <link rel="dns-prefetch" href="https://gtm.vreeman.com">
     <title>If–, a poem by Joseph Rudyard Kipling</title>
@@ -29,13 +30,30 @@ body {
   max-width: 25em;
   text-align: center;
 }
-h1, h2 {
+h1, .author {
   margin: 0;
   font-weight: 300;
+  text-wrap: balance;
 }
-p {
+.author {
+  font-size: 1.5em;
+}
+audio {
+  display: block;
+  width: 100%;
+  margin: 1em 0;
+}
+.stanza {
   font-family: Georgia, serif;
   font-style: italic;
+  text-wrap: balance;
+}
+.stanza + .stanza {
+  margin-top: 3.618em;
+}
+.stanza span {
+  display: block;
+  margin: 1em 0;
 }
 small {
   font-family: BlinkMacSystemFont, -apple-system, "Segoe UI", system-ui, Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
@@ -120,44 +138,52 @@ ul {
   </head>
   <body>
     <noscript><iframe src="https://gtm.vreeman.com/ns.html?id=GTM-WKSDWK" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <main>
     <h1>If–</h1>
-    <h2>by Joseph Rudyard Kipling</h2>
+    <p class="author">by Joseph Rudyard Kipling</p>
+    <audio controls preload="none" src="if.mp3" aria-label="Listen to If–"></audio>
     <hr>
-    <p>If you can keep your head when all about you</p>
-    <p>Are losing theirs and blaming it on you;</p>
-    <p>If you can trust yourself when all men doubt you,</p>
-    <p>But make allowance for their doubting too;</p>
-    <p>If you can wait and not be tired by waiting,</p>
-    <p>Or being lied about, don't deal in lies,</p>
-    <p>Or being hated, don't give way to hating,</p>
-    <p>And yet don't look too good, nor talk too wise;</p>
-    <br>
-    <p>If you can dream — and not make dreams your master;</p>
-    <p>If you can think — and not make thoughts your aim,</p>
-    <p>If you can meet with Triumph and Disaster</p>
-    <p>And treat those two impostors just the same;</p>
-    <p>If you can bear to hear the truth you've spoken</p>
-    <p>Twisted by knaves to make a trap for fools,</p>
-    <p>Or watch the things you gave your life to, broken,</p>
-    <p>And stoop and build 'em up with worn-out tools;</p>
-    <br>
-    <p>If you can make one heap of all your winnings</p>
-    <p>And risk it on one turn of pitch-and-toss,</p>
-    <p>And lose, and start again at your beginnings</p>
-    <p>And never breathe a word about your loss;</p>
-    <p>If you can force your heart and nerve and sinew</p>
-    <p>To serve your turn long after they are gone,</p>
-    <p>And so hold on when there is nothing in you</p>
-    <p>Except the Will which says to them: 'Hold on!'</p>
-    <br>
-    <p>If you can talk with crowds and keep your virtue,</p>
-    <p>Or walk with Kings — nor lose the common touch,</p>
-    <p>If neither foes nor loving friends can hurt you,</p>
-    <p>If all men count with you, but none too much;</p>
-    <p>If you can fill the unforgiving minute</p>
-    <p>With sixty seconds' worth of distance run,</p>
-    <p>Yours is the Earth and everything that's in it,</p>
-    <p>And — which is more — you'll be a Man, my son!</p>
+    <p class="stanza">
+      <span>If you can keep your head when all about you</span>
+      <span>Are losing theirs and blaming it on you;</span>
+      <span>If you can trust yourself when all men doubt you,</span>
+      <span>But make allowance for their doubting too;</span>
+      <span>If you can wait and not be tired by waiting,</span>
+      <span>Or being lied about, don't deal in lies,</span>
+      <span>Or being hated, don't give way to hating,</span>
+      <span>And yet don't look too good, nor talk too wise;</span>
+    </p>
+    <p class="stanza">
+      <span>If you can dream — and not make dreams your master;</span>
+      <span>If you can think — and not make thoughts your aim,</span>
+      <span>If you can meet with Triumph and Disaster</span>
+      <span>And treat those two impostors just the same;</span>
+      <span>If you can bear to hear the truth you've spoken</span>
+      <span>Twisted by knaves to make a trap for fools,</span>
+      <span>Or watch the things you gave your life to, broken,</span>
+      <span>And stoop and build 'em up with worn-out tools;</span>
+    </p>
+    <p class="stanza">
+      <span>If you can make one heap of all your winnings</span>
+      <span>And risk it on one turn of pitch-and-toss,</span>
+      <span>And lose, and start again at your beginnings</span>
+      <span>And never breathe a word about your loss;</span>
+      <span>If you can force your heart and nerve and sinew</span>
+      <span>To serve your turn long after they are gone,</span>
+      <span>And so hold on when there is nothing in you</span>
+      <span>Except the Will which says to them: 'Hold on!'</span>
+    </p>
+    <p class="stanza">
+      <span>If you can talk with crowds and keep your virtue,</span>
+      <span>Or walk with Kings — nor lose the common touch,</span>
+      <span>If neither foes nor loving friends can hurt you,</span>
+      <span>If all men count with you, but none too much;</span>
+      <span>If you can fill the unforgiving minute</span>
+      <span>With sixty seconds' worth of distance run,</span>
+      <span>Yours is the Earth and everything that's in it,</span>
+      <span>And — which is more — you'll be a Man, my son!</span>
+    </p>
+    </main>
     <hr>
     <footer data-nosnippet>
       <ul>
