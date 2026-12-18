@@ -2,8 +2,8 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
+    <meta name="text-scale" content="scale">
     <link rel="preconnect" href="https://gtm.vreeman.com" crossorigin>
     <link rel="dns-prefetch" href="https://gtm.vreeman.com">
     <title>Experiment, a song by Cole Albert Porter</title>
@@ -14,89 +14,171 @@
 @view-transition {
   navigation: auto;
 }
-html {
-  overflow-y: scroll;
-  overflow-x: hidden;
-  -webkit-text-size-adjust: 100%;
-  -ms-text-size-adjust: 100%;
+* {
+  font-family: "New York", -apple-system-ui-serif, ui-serif, Palatino, Georgia, Cambria, "Times New Roman", Times, serif;
+  -webkit-font-smoothing: subpixel-antialiased;
+  text-rendering: optimizeLegibility;
 }
 body {
-  font-family: BlinkMacSystemFont, -apple-system, "Segoe UI", system-ui, Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-  font-size: 1.125em;
-  line-height: 1.618;
-  margin: 1% auto;
-  padding: 0 3%;
-  max-width: 25em;
-  text-align: center;
+  max-width: 37.5rem;
+  margin: 0 auto;
+  padding: 1.5rem 0.375rem;
+  font-size: 1.125rem;
+  line-height: 1.8;
+  text-align: start;
+  overflow-wrap: break-word;
 }
-h1, h2 {
-  margin: 0;
-  font-weight: 300;
+h1 {
+  hyphens: manual;
+  text-wrap: balance;
 }
 p {
-  font-family: Georgia, serif;
-  font-style: italic;
+  text-wrap: pretty;
 }
-small {
-  font-family: BlinkMacSystemFont, -apple-system, "Segoe UI", system-ui, Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-  font-style: normal;
-}
-hr {
+iframe {
+  display: block;
+  width: 100%;
   border: 0;
-  border-top: 1px solid oklch(0.85 0.00 none);
+  border-radius: 12px;
 }
-footer {
+.stanza span {
+  display: block;
+  padding-left: 1.5em;
+  text-indent: -1.5em;
+}
+.author {
+  font-size: 1.17em;
+  font-weight: bold;
+}
+a {
+  color: light-dark(oklch(0.52 0.18 255.84), oklch(0.77 0.13 244.77));
+  text-decoration-skip-ink: auto;
+}
+a:active, a:focus, a:hover {
+  color: oklch(0.67 0.18 251.85);
+}
+a:focus-visible {
+  outline: 3px solid oklch(0.77 0.13 244.77);
+  outline-offset: 1px;
+}
+.breadcrumb a {
+  color: color-mix(in oklch, currentColor 75%, transparent);
+  text-decoration: none;
+}
+.breadcrumb a:hover, .breadcrumb a:focus-visible {
+  color: light-dark(oklch(0.52 0.18 255.84), oklch(0.77 0.13 244.77));
+  text-decoration: underline;
+}
+.breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
   font-size: 1rem;
 }
-ul {
-  list-style: none;
-  padding: initial;
+.breadcrumb li + li::before {
+  content: "›" / "";
+  margin-inline-end: 0.5em;
+}
+.breadcrumb [aria-current="page"] {
+  color: inherit;
+  font-weight: bold;
+  text-decoration: none;
 }
 </style>
 <script type="application/ld+json">
 {
-  "@context": "http://schema.org",
-  "@type": [
-    "MusicRecording",
-    "MusicComposition"
-  ],
-  "name": "Experiment",
-  "byArtist": {
-    "@type": "Person",
-    "@id": "#coleporter",
-    "name": "Cole Porter",
-    "sameAs": [
-      "https://www.wikidata.org/wiki/Q215120",
-      "https://en.wikipedia.org/wiki/Cole_Porter"
-    ]
-  },
-  "composer": {
-    "@id": "#coleporter"
-  },
-  "lyricist": {
-    "@id": "#coleporter"
-  },
-  "inAlbum": {
-    "@type": "MusicAlbum",
-    "name": "Nymph Errant",
-    "sameAs": [
-      "https://www.wikidata.org/wiki/Q1313147",
-      "https://en.wikipedia.org/wiki/Nymph_Errant"
-    ]
-  },
-  "duration": "PT2M20S",
-  "datePublished": "1933",
-  "genre": "Musical",
-  "inLanguage": {
-    "@type": "Language",
-    "name": "English",
-    "alternateName": "en"
-  },
-  "lyrics": "Experiment. Make it your motto day and night. Experiment. And it will lead you to the light. The apple on the top of the tree. Is never too high to achieve, So take an example from Eve, Experiment. Be curious, Though interfering friends may frown. Get furious. At each attempt to hold you down.If this advice you'll only employ. The future can offer you infinite joy. And merriment, Experiment. And you'll see",
-  "text": "Experiment. Make it your motto day and night. Experiment. And it will lead you to the light. The apple on the top of the tree. Is never too high to achieve, So take an example from Eve, Experiment. Be curious, Though interfering friends may frown. Get furious. At each attempt to hold you down.If this advice you'll only employ. The future can offer you infinite joy. And merriment, Experiment. And you'll see",
-  "audio": "https://open.spotify.com/track/23i77phF1cMeJPETAxVo4s?si=f11a6ed29bfd4a22",
-  "sameAs": [
-    "https://musicbrainz.org/recording/333ce98a-8825-4d4e-a4ee-9a825360fa95"
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "MusicComposition",
+      "@id": "https://vreeman.com/experiment#song",
+      "name": "Experiment",
+      "url": "https://vreeman.com/experiment",
+      "composer": {
+        "@id": "https://vreeman.com/experiment#coleporter"
+      },
+      "lyricist": {
+        "@id": "https://vreeman.com/experiment#coleporter"
+      },
+      "datePublished": "1933",
+      "genre": "Musical theatre",
+      "inLanguage": "en",
+      "isPartOf": {
+        "@type": "CreativeWork",
+        "name": "Nymph Errant",
+        "dateCreated": "1933",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q1313147",
+          "https://en.wikipedia.org/wiki/Nymph_Errant"
+        ]
+      },
+      "lyrics": {
+        "@type": "CreativeWork",
+        "inLanguage": "en",
+        "text": "Experiment.\nMake it your motto day and night.\nExperiment.\nAnd it will lead you to the light.\nThe apple on the top of the tree\nIs never too high to achieve,\nSo take an example from Eve,\nExperiment.\n\nBe curious,\nThough interfering friends may frown.\nGet furious\nAt each attempt to hold you down.\nIf this advice you'll only employ\nThe future can offer you infinite joy\nAnd merriment,\nExperiment\nAnd you'll see"
+      },
+      "recordedAs": {
+        "@type": "MusicRecording",
+        "name": "Experiment",
+        "duration": "PT2M20S",
+        "byArtist": {
+          "@id": "https://vreeman.com/experiment#coleporter"
+        },
+        "url": "https://open.spotify.com/track/23i77phF1cMeJPETAxVo4s"
+      }
+    },
+    {
+      "@type": "Person",
+      "@id": "https://vreeman.com/experiment#coleporter",
+      "name": "Cole Porter",
+      "birthDate": "1891-06-09",
+      "deathDate": "1964-10-15",
+      "birthPlace": {
+        "@type": "Place",
+        "name": "Peru, Indiana",
+        "sameAs": "https://www.wikidata.org/wiki/Q386657"
+      },
+      "deathPlace": {
+        "@type": "Place",
+        "name": "Santa Monica, California",
+        "sameAs": "https://www.wikidata.org/wiki/Q47164"
+      },
+      "gender": "https://schema.org/Male",
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q215120",
+        "https://en.wikipedia.org/wiki/Cole_Porter",
+        "https://viaf.org/viaf/5118684",
+        "https://isni.org/isni/0000000108653610"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vreeman.com/experiment#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vreeman.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Poems",
+          "item": "https://vreeman.com/poems"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Experiment",
+          "item": "https://vreeman.com/experiment"
+        }
+      ]
+    }
   ]
 }
 </script>
@@ -119,61 +201,39 @@ ul {
   </head>
   <body>
     <noscript><iframe src="https://gtm.vreeman.com/ns.html?id=GTM-WKSDWK" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <nav class="breadcrumb" aria-label="Breadcrumbs">
+      <ol>
+        <li><a href="https://vreeman.com/">Home</a></li>
+        <li><a href="https://vreeman.com/poems">Poems</a></li>
+        <li><a href="https://vreeman.com/experiment" aria-current="page">Experiment</a></li>
+      </ol>
+    </nav>
+    <main>
     <h1>Experiment</h1>
-    <h2>by Cole Porter</h2>
-    <hr>
-    <p>Experiment.</p>
-    <p>Make it your motto day and night.</p>
-    <p>Experiment.</p>
-    <p>And it will lead you to the light.</p>
-    <p>The apple on the top of the tree</p>
-    <p>Is never too high to achieve,</p>
-    <p>So take an example from Eve,</p>
-    <p>Experiment.</p>
-    <p>Be curious,</p>
-    <p>Though interfering friends may frown.</p>
-    <p>Get furious</p>
-    <p>At each attempt to hold you down.</p>
-    <p>If this advice you'll only employ</p>
-    <p>The future can offer you infinite joy</p>
-    <p>And merriment,</p>
-    <p>Experiment</p>
-    <p>And you'll see</p>
-    <iframe loading="lazy" importance="low" src="https://open.spotify.com/embed/track/23i77phF1cMeJPETAxVo4s" width="300" height="80" frameborder="0" allowtransparency="true" allow="encrypted-media"></iframe>
-    <hr>
-    <footer data-nosnippet>
-      <ul>
-        <li><a href="https://vreeman.com/meditations/" title="Meditations by Marcus Aurelius. Translation and Introduction by Gregory Hays.">Meditations by Marcus Aurelius</a></li>
-        <li><a href="https://vreeman.com/discourses/" title="Arrian’s Discourses of Epictetus. Translated and edited by Robert Dobbin.">Discourses of Epictetus</a>
-          <ul>
-            <li><a href="https://vreeman.com/discourses/enchiridion" title="Arrian’s Enchiridion of Epictetus. Translated and edited by Robert Dobbin.">Enchiridion of Epictetus</a></li>
-            <li><a href="https://vreeman.com/discourses/fragments" title="Arrian’s Fragments of Epictetus. Translated and edited by Robert Dobbin.">Fragments of Epictetus</a></li>
-          </ul>
-        </li>
-        <li><a href="https://vreeman.com/seneca/" title="Moral Letters and Essays from Roman Stoic philosopher Seneca the Younger">Letters and Essays by Seneca</a></li>
-        <li><a href="https://vreeman.com/stockdale/" title="Essays on Stoicism by James Stockdale">Essays on Stoicism by James Stockdale</a></li>
-        <li><a href="https://vreeman.com/roosevelt/" title="Citizenship in a Republic - The Man in the Arena. A speech by Theodore Roosevelt">The Man in the Arena by Theodore Roosevelt</a></li>
-        <li><a href="https://vreeman.com/invictus" title="Invictus, a poem by William Ernest Henley">Invictus by William Ernest Henley</a></li>
-        <li><a href="https://vreeman.com/if" title="If—, a poem by Joseph Rudyard Kipling">If— by Joseph Rudyard Kipling</a></li>
-        <li><a href="https://vreeman.com/experiment" title="Experiment, a song by Cole Albert Porter">Experiment by Cole Porter</a></li>
-      </ul>
-      <p><small><span class="copy"></span></small></p>
-    </footer>
-<script>
-window.onload = function(){
-  setTimeout(function(){
-    window.performance = window.performance || window.mozPerformance || window.msPerformance || window.webkitPerformance || {};
-    var t = performance.timing || {};
-    if (!t) {
-      return;
-    }
-    var start = t.navigationStart,
-        end = t.loadEventEnd,
-        loadTime = (end - start) / 1000;
-    var copy = document.querySelectorAll('.copy');
-    copy[0].innerHTML += "loaded in " + loadTime + " seconds.";
-  }, 0); 
-}
-</script>
+    <p class="stanza">
+      <span>Experiment.</span>
+      <span>Make it your motto day and night.</span>
+      <span>Experiment.</span>
+      <span>And it will lead you to the light.</span>
+      <span>The apple on the top of the tree</span>
+      <span>Is never too high to achieve,</span>
+      <span>So take an example from Eve,</span>
+      <span>Experiment.</span>
+    </p>
+    <p class="stanza">
+      <span>Be curious,</span>
+      <span>Though interfering friends may frown.</span>
+      <span>Get furious</span>
+      <span>At each attempt to hold you down.</span>
+      <span>If this advice you'll only employ</span>
+      <span>The future can offer you infinite joy</span>
+      <span>And merriment,</span>
+      <span>Experiment</span>
+      <span>And you'll see</span>
+    </p>
+    <iframe loading="lazy" title="Experiment by Cole Porter on Spotify" src="https://open.spotify.com/embed/track/23i77phF1cMeJPETAxVo4s" height="80" allow="encrypted-media"></iframe>
+    <p class="author">&mdash; Cole Porter</p>
+    <p>Cole Porter (1891–1964) wrote the words and music of <cite>Experiment</cite> for <cite>Nymph Errant</cite>, his 1933 London musical. In the show, a chemistry teacher sings it to her students as they leave finishing school.</p>
+    </main>
   </body>
 </html>
