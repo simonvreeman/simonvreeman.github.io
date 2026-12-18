@@ -86,7 +86,7 @@ it ever matters the fix is per-entry provenance in the generator, not a change t
 
 ## Tools
 
-**`search_content`** — the 21-page `CATALOG` in the function itself, kept in sync by hand with the
+**`search_content`** — the 23-page `CATALOG` in the function itself, kept in sync by hand with the
 WebMCP catalog in `index.html`. Case-insensitive substring over title, URL and tags; returns
 `title — url` per hit.
 

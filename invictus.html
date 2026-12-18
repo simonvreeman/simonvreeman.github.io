@@ -2,7 +2,6 @@
 <html lang="en">
   <head>
     <meta charset="utf-8">
-    <meta http-equiv="x-ua-compatible" content="ie=edge">
     <meta name="viewport" content="width=device-width, initial-scale=1">
     <meta name="text-scale" content="scale">
     <link rel="preconnect" href="https://gtm.vreeman.com" crossorigin>
@@ -15,60 +14,76 @@
 @view-transition {
   navigation: auto;
 }
-html {
-  overflow-y: scroll;
-  overflow-x: hidden;
-  -webkit-text-size-adjust: 100%;
-  -ms-text-size-adjust: 100%;
+* {
+  font-family: "New York", -apple-system-ui-serif, ui-serif, Palatino, Georgia, Cambria, "Times New Roman", Times, serif;
+  -webkit-font-smoothing: subpixel-antialiased;
+  text-rendering: optimizeLegibility;
 }
 body {
-  font-family: BlinkMacSystemFont, -apple-system, "Segoe UI", system-ui, Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-  font-size: 1.125em;
-  line-height: 1.618;
-  margin: 1% auto;
-  padding: 0 3%;
-  max-width: 25em;
-  text-align: center;
+  max-width: 37.5rem;
+  margin: 0 auto;
+  padding: 1.5rem 0.375rem;
+  font-size: 1.125rem;
+  line-height: 1.8;
+  text-align: start;
+  overflow-wrap: break-word;
 }
-h1, .author {
-  margin: 0;
-  font-weight: 300;
+h1 {
+  hyphens: manual;
   text-wrap: balance;
 }
-.author {
-  font-size: 1.5em;
+p {
+  text-wrap: pretty;
 }
 audio {
-  display: block;
   width: 100%;
-  margin: 1em 0;
-}
-.stanza {
-  font-family: Georgia, serif;
-  font-style: italic;
-  text-wrap: balance;
-}
-.stanza + .stanza {
-  margin-top: 3.618em;
 }
 .stanza span {
   display: block;
-  margin: 1em 0;
+  padding-left: 1.5em;
+  text-indent: -1.5em;
 }
-small {
-  font-family: BlinkMacSystemFont, -apple-system, "Segoe UI", system-ui, Roboto, Helvetica, Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
-  font-style: normal;
+.author {
+  font-size: 1.17em;
+  font-weight: bold;
 }
-hr {
-  border: 0;
-  border-top: 1px solid oklch(0.85 0.00 none);
+a {
+  color: light-dark(oklch(0.52 0.18 255.84), oklch(0.77 0.13 244.77));
+  text-decoration-skip-ink: auto;
 }
-footer {
-  font-size:1rem;
+a:active, a:focus, a:hover {
+  color: oklch(0.67 0.18 251.85);
 }
-ul {
+a:focus-visible {
+  outline: 3px solid oklch(0.77 0.13 244.77);
+  outline-offset: 1px;
+}
+.breadcrumb a {
+  color: color-mix(in oklch, currentColor 75%, transparent);
+  text-decoration: none;
+}
+.breadcrumb a:hover, .breadcrumb a:focus-visible {
+  color: light-dark(oklch(0.52 0.18 255.84), oklch(0.77 0.13 244.77));
+  text-decoration: underline;
+}
+.breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em;
+  margin: 0;
+  padding: 0;
   list-style: none;
-  padding: initial;
+  font-size: 1rem;
+}
+.breadcrumb li + li::before {
+  content: "›" / "";
+  margin-inline-end: 0.5em;
+}
+.breadcrumb [aria-current="page"] {
+  color: inherit;
+  font-weight: bold;
+  text-decoration: none;
 }
 </style>
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start': new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://gtm.vreeman.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-WKSDWK');</script>
@@ -89,29 +104,89 @@ ul {
     <meta name="twitter:image" content="https://vreeman.com/img/tile-wide.png">
 <script type="application/ld+json">
 {
-  "@context": "https://schema.org/",
+  "@context": "https://schema.org",
   "@graph": [
     {
-      "@id": "https://vreeman.com/invictus#/schema/poem",
       "@type": "CreativeWork",
+      "@id": "https://vreeman.com/invictus#poem",
       "name": "Invictus",
       "url": "https://vreeman.com/invictus",
+      "inLanguage": "en",
+      "genre": "Poetry",
+      "dateCreated": "1875",
+      "datePublished": "1888",
       "author": {
-        "@id": "#author"
+        "@id": "https://vreeman.com/invictus#author"
+      },
+      "isPartOf": {
+        "@type": "Book",
+        "name": "Book of Verses",
+        "datePublished": "1888",
+        "author": {
+          "@id": "https://vreeman.com/invictus#author"
+        },
+        "sameAs": "https://www.wikidata.org/wiki/Q29994886"
       },
       "sameAs": [
         "http://www.wikidata.org/entity/Q623508",
         "https://en.wikipedia.org/wiki/Invictus"
       ],
-      "text": "Out of the night that covers me\nBlack as the pit from pole to pole,\nI thank whatever gods may be\nFor my unconquerable soul.\n\nIn the fell clutch of circumstance,\nI have not winced nor cried aloud.\nUnder the bludgeonings of chance\nMy head is bloody, but unbowed.\n\nBeyond this place of wrath and tears\nLooms but the Horror of the shade,\nAnd yet the menace of the years\nFinds, and shall find, me unafraid.\n\nIt matters not how strait the gate,\nHow charged with punishments the scroll,\nI am the master of my fate\nI am the captain of my soul."
+      "text": "Out of the night that covers me,\nBlack as the pit from pole to pole,\nI thank whatever gods may be\nFor my unconquerable soul.\n\nIn the fell clutch of circumstance,\nI have not winced nor cried aloud.\nUnder the bludgeonings of chance\nMy head is bloody, but unbowed.\n\nBeyond this place of wrath and tears\nLooms but the Horror of the shade,\nAnd yet the menace of the years\nFinds, and shall find, me unafraid.\n\nIt matters not how strait the gate,\nHow charged with punishments the scroll,\nI am the master of my fate:\nI am the captain of my soul.",
+      "audio": {
+        "@type": "AudioObject",
+        "name": "Invictus, read aloud",
+        "contentUrl": "https://vreeman.com/invictus.mp3",
+        "encodingFormat": "audio/mpeg",
+        "duration": "PT41S",
+        "inLanguage": "en"
+      }
     },
     {
-      "@id": "#author",
       "@type": "Person",
+      "@id": "https://vreeman.com/invictus#author",
       "name": "William Ernest Henley",
+      "birthDate": "1849-08-23",
+      "deathDate": "1903-07-11",
+      "birthPlace": {
+        "@type": "Place",
+        "name": "Gloucester",
+        "sameAs": "https://www.wikidata.org/wiki/Q170497"
+      },
+      "deathPlace": {
+        "@type": "Place",
+        "name": "Woking",
+        "sameAs": "https://www.wikidata.org/wiki/Q646225"
+      },
+      "gender": "https://schema.org/Male",
       "sameAs": [
         "http://www.wikidata.org/entity/Q552617",
-        "https://en.wikipedia.org/wiki/William_Ernest_Henley"
+        "https://en.wikipedia.org/wiki/William_Ernest_Henley",
+        "https://viaf.org/viaf/9863730",
+        "https://isni.org/isni/0000000115929777"
+      ]
+    },
+    {
+      "@type": "BreadcrumbList",
+      "@id": "https://vreeman.com/invictus#breadcrumb",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://vreeman.com/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Poems",
+          "item": "https://vreeman.com/poems"
+        },
+        {
+          "@type": "ListItem",
+          "position": 3,
+          "name": "Invictus",
+          "item": "https://vreeman.com/invictus"
+        }
       ]
     }
   ]
@@ -120,13 +195,18 @@ ul {
   </head>
   <body>
     <noscript><iframe src="https://gtm.vreeman.com/ns.html?id=GTM-WKSDWK" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <nav class="breadcrumb" aria-label="Breadcrumbs">
+      <ol>
+        <li><a href="https://vreeman.com/">Home</a></li>
+        <li><a href="https://vreeman.com/poems">Poems</a></li>
+        <li><a href="https://vreeman.com/invictus" aria-current="page">Invictus</a></li>
+      </ol>
+    </nav>
     <main>
     <h1>Invictus</h1>
-    <p class="author">by William Ernest Henley</p>
     <audio controls preload="none" src="invictus.mp3" aria-label="Listen to Invictus"></audio>
-    <hr>
     <p class="stanza">
-      <span>Out of the night that covers me</span>
+      <span>Out of the night that covers me,</span>
       <span>Black as the pit from pole to pole,</span>
       <span>I thank whatever gods may be</span>
       <span>For my unconquerable soul.</span>
@@ -146,44 +226,11 @@ ul {
     <p class="stanza">
       <span>It matters not how strait the gate,</span>
       <span>How charged with punishments the scroll,</span>
-      <span>I am the master of my fate</span>
+      <span>I am the master of my fate:</span>
       <span>I am the captain of my soul.</span>
     </p>
+    <p class="author">&mdash; William Ernest Henley</p>
+    <p>William Ernest Henley (1849–1903) wrote <cite>Invictus</cite> in 1875 and published it in 1888 in his first collection, <cite>Book of Verses</cite>. James Stockdale tells how its last verse reached him in a prisoner-of-war camp in <a href="https://vreeman.com/stockdale/courage-under-fire">Courage Under Fire</a>.</p>
     </main>
-    <hr>
-    <footer data-nosnippet>
-      <ul>
-        <li><a href="https://vreeman.com/meditations/" title="Meditations by Marcus Aurelius. Translation and Introduction by Gregory Hays.">Meditations by Marcus Aurelius</a></li>
-        <li><a href="https://vreeman.com/discourses/" title="Arrian’s Discourses of Epictetus. Translated and edited by Robert Dobbin.">Discourses of Epictetus</a>
-          <ul>
-            <li><a href="https://vreeman.com/discourses/enchiridion" title="Arrian’s Enchiridion of Epictetus. Translated and edited by Robert Dobbin.">Enchiridion of Epictetus</a></li>
-            <li><a href="https://vreeman.com/discourses/fragments" title="Arrian’s Fragments of Epictetus. Translated and edited by Robert Dobbin.">Fragments of Epictetus</a></li>
-          </ul>
-        </li>
-        <li><a href="https://vreeman.com/seneca/" title="Moral Letters and Essays from Roman Stoic philosopher Seneca the Younger">Letters and Essays by Seneca</a></li>
-        <li><a href="https://vreeman.com/stockdale/" title="Essays on Stoicism by James Stockdale">Essays on Stoicism by James Stockdale</a></li>
-        <li><a href="https://vreeman.com/roosevelt/" title="Citizenship in a Republic - The Man in the Arena. A speech by Theodore Roosevelt">The Man in the Arena by Theodore Roosevelt</a></li>
-        <li><a href="https://vreeman.com/invictus" title="Invictus, a poem by William Ernest Henley">Invictus by William Ernest Henley</a></li>
-        <li><a href="https://vreeman.com/if" title="If–, a poem by Joseph Rudyard Kipling">If– by Joseph Rudyard Kipling</a></li>
-        <li><a href="https://vreeman.com/experiment" title="Experiment, a song by Cole Albert Porter">Experiment by Cole Porter</a></li>
-      </ul>
-      <p><small><span class="copy"></span></small></p>
-    </footer>
-<script>
-window.onload = function(){
-  setTimeout(function(){
-    window.performance = window.performance || window.mozPerformance || window.msPerformance || window.webkitPerformance || {};
-    var t = performance.timing || {};
-    if (!t) {
-      return;
-    }
-    var start = t.navigationStart,
-        end = t.loadEventEnd,
-        loadTime = (end - start) / 1000;
-    var copy = document.querySelectorAll('.copy');
-    copy[0].innerHTML += "loaded in " + loadTime + " seconds.";
-  }, 0); 
-}
-</script>
   </body>
 </html>

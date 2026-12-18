@@ -79,10 +79,12 @@ const CATALOG = [
   { title: "Stockdale — The Stoic Warrior's Triad", url: "https://vreeman.com/stockdale/stoic-warriors-triad", tags: "stoicism stockdale tranquility fearlessness freedom" },
   { title: "Stockdale — Master of My Fate", url: "https://vreeman.com/stockdale/master-of-my-fate", tags: "stoicism stockdale hanoi prison fate" },
   { title: "The Man in the Arena — Theodore Roosevelt", url: "https://vreeman.com/roosevelt/", tags: "roosevelt man arena speech courage critic" },
+  { title: "Poems — Baudelaire, Henley, Kipling and Cavafy", url: "https://vreeman.com/poems", tags: "poems poetry poem baudelaire henley kipling cavafy audio" },
   { title: "Invictus — William Ernest Henley", url: "https://vreeman.com/invictus", tags: "poem invictus henley unconquerable soul" },
   { title: "If— — Rudyard Kipling", url: "https://vreeman.com/if", tags: "poem if kipling" },
   { title: "Experiment — Cole Porter", url: "https://vreeman.com/experiment", tags: "song cole porter experiment" },
   { title: "Get Drunk — Charles Baudelaire", url: "https://vreeman.com/drunk", tags: "poem baudelaire enivrez-vous get drunk" },
+  { title: "Ithaca — Constantine P. Cavafy", url: "https://vreeman.com/ithaca", tags: "poem ithaca ithaka cavafy greek journey" },
 ];
 
 const SEARCH_TOOL = {
