@@ -35,19 +35,6 @@
   audio {
     width: 100%;
   }
-  fieldset {
-    border: 0;
-    margin: 0;
-    padding: 0;
-  }
-  legend {
-    float: left;
-    margin-inline-end: 1rem;
-    padding: 0;
-  }
-  fieldset label {
-    margin-inline-end: 1rem;
-  }
   .author {
     font-size: 1.17em;
     font-weight: bold;
@@ -91,25 +78,10 @@
 <main>
   <h1>Get Drunk (<em lang="fr">Enivrez-vous</em>)</h1>
   <audio controls preload="none" src="drunk.mp3" aria-label="Listen to Get Drunk"></audio>
-  <fieldset id="voices" hidden>
-    <legend>Read by</legend>
-    <label><input type="radio" name="voice" value="drunk.mp3" autocomplete="off" checked> Gideon</label>
-    <label><input type="radio" name="voice" value="drunk-alder.mp3" autocomplete="off"> Alder</label>
-  </fieldset>
   <p>One should always be drunk. That's the great thing; the only question. Not to feel the horrible burden of Time weighing on your shoulders and bowing you to the earth, you should be drunk without respite.</p>
   <p>Drunk with what? With wine, with poetry, or with virtue, as you please. But get drunk.</p>
   <p>And if, sometimes, you should happen to awake, on the stairs of a palace, on the green grass of a ditch, in the dreary solitude of your own room, and find that your drunkenness is ebbing or has vanished, ask the wind and the wave, ask star, bird, or clock, ask everything that flies, everything that moans, everything that flows, everything that sings, everything that speaks, ask them the Time; and the wind, the wave, the star, the bird and the clock will all reply: "It is Time to get drunk! If you are not to be the martyred slaves of Time, be perpetually drunk! With wine, with poetry, or with virtue, as you please."</p>
   <p class="author">&mdash; Charles Baudelaire</p>
   <p><cite lang="fr">Le Spleen de Paris</cite>, a collection of 50 short prose poems by Charles Baudelaire which was posthumously published in 1869.</p>
 </main>
-<script>
-  const audio = document.querySelector('audio');
-  const voices = document.getElementById('voices');
-  voices.hidden = false;
-  voices.addEventListener('change', (event) => {
-    const playing = !audio.paused && !audio.ended;
-    audio.src = event.target.value;
-    if (playing) audio.play();
-  });
-</script>
 </body></html>
