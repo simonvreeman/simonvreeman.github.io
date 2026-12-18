@@ -84,7 +84,7 @@ const CATALOG = [
   { title: "If— — Rudyard Kipling", url: "https://vreeman.com/if", tags: "poem if kipling" },
   { title: "Experiment — Cole Porter", url: "https://vreeman.com/experiment", tags: "song cole porter experiment" },
   { title: "Get Drunk — Charles Baudelaire", url: "https://vreeman.com/drunk", tags: "poem baudelaire enivrez-vous get drunk" },
-  { title: "Ithaca — Constantine P. Cavafy", url: "https://vreeman.com/ithaca", tags: "poem ithaca ithaka cavafy greek journey" },
+  { title: "Ithaka — Constantine P. Cavafy", url: "https://vreeman.com/ithaca", tags: "poem ithaca ithaka cavafy greek journey" },
 ];
 
 const SEARCH_TOOL = {
