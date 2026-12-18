@@ -43,35 +43,103 @@
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@type": "CreativeWork",
-  "name": "Get Drunk (Enivrez-vous)",
-  "author": {
-    "@type": "Person",
-    "name": "Charles Baudelaire"
-  },
-  "datePublished": "1869",
-  "inLanguage": "en",
-  "isPartOf": {
-    "@type": "Book",
-    "name": "Le Spleen de Paris",
-    "author": {
+  "@graph": [
+    {
+      "@type": "CreativeWork",
+      "@id": "https://vreeman.com/drunk#poem",
+      "name": "Get Drunk",
+      "alternateName": "Enivrez-vous",
+      "url": "https://vreeman.com/drunk",
+      "inLanguage": "en",
+      "genre": "Prose poetry",
+      "author": {
+        "@id": "https://vreeman.com/drunk#baudelaire"
+      },
+      "abstract": "A prose poem urging the reader to stay drunk—on wine, poetry, or virtue—to escape the burdens of time and reality.",
+      "translationOfWork": {
+        "@id": "https://vreeman.com/drunk#enivrez-vous"
+      },
+      "audio": {
+        "@type": "AudioObject",
+        "name": "Get Drunk, read aloud",
+        "contentUrl": "https://vreeman.com/drunk.mp3",
+        "encodingFormat": "audio/mpeg",
+        "duration": "PT1M6S",
+        "inLanguage": "en"
+      }
+    },
+    {
+      "@type": "CreativeWork",
+      "@id": "https://vreeman.com/drunk#enivrez-vous",
+      "name": "Enivrez-vous",
+      "inLanguage": "fr",
+      "genre": "Prose poetry",
+      "datePublished": "1864-02-07",
+      "author": {
+        "@id": "https://vreeman.com/drunk#baudelaire"
+      },
+      "isPartOf": {
+        "@id": "https://vreeman.com/drunk#le-spleen-de-paris"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q3054395",
+        "https://fr.wikipedia.org/wiki/Enivrez-vous"
+      ]
+    },
+    {
+      "@type": "Book",
+      "@id": "https://vreeman.com/drunk#le-spleen-de-paris",
+      "name": "Le Spleen de Paris",
+      "inLanguage": "fr",
+      "datePublished": "1869",
+      "author": {
+        "@id": "https://vreeman.com/drunk#baudelaire"
+      },
+      "publisher": {
+        "@type": "Organization",
+        "name": "Michel Lévy Frères",
+        "sameAs": [
+          "https://www.wikidata.org/wiki/Q3310248",
+          "https://en.wikipedia.org/wiki/Michel_L%C3%A9vy_Fr%C3%A8res"
+        ]
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q2250614",
+        "https://en.wikipedia.org/wiki/Le_Spleen_de_Paris",
+        "https://fr.wikipedia.org/wiki/Le_Spleen_de_Paris"
+      ]
+    },
+    {
       "@type": "Person",
-      "name": "Charles Baudelaire"
-    },
-    "publisher": {
-      "@type": "Organization",
-      "name": "Michel Lévy Frères"
-    },
-    "datePublished": "1869"
-  },
-  "genre": "Prose poetry",
-  "publisher": {
-    "@type": "Organization",
-    "name": "Michel Lévy Frères"
-  },
-  "abstract": "A prose poem urging the reader to stay drunk—on wine, poetry, or virtue—to escape the burdens of time and reality.",
-  "url": "https://vreeman.com/drunk"
-}    
+      "@id": "https://vreeman.com/drunk#baudelaire",
+      "name": "Charles Baudelaire",
+      "birthDate": "1821-04-09",
+      "deathDate": "1867-08-31",
+      "birthPlace": {
+        "@type": "Place",
+        "name": "Paris",
+        "sameAs": "https://www.wikidata.org/wiki/Q90"
+      },
+      "deathPlace": {
+        "@type": "Place",
+        "name": "Paris",
+        "sameAs": "https://www.wikidata.org/wiki/Q90"
+      },
+      "nationality": {
+        "@type": "Country",
+        "name": "France",
+        "sameAs": "https://www.wikidata.org/wiki/Q142"
+      },
+      "sameAs": [
+        "https://www.wikidata.org/wiki/Q501",
+        "https://en.wikipedia.org/wiki/Charles_Baudelaire",
+        "https://fr.wikipedia.org/wiki/Charles_Baudelaire",
+        "https://viaf.org/viaf/17218730",
+        "https://isni.org/isni/0000000121221863"
+      ]
+    }
+  ]
+}
 </script>
 </head>
 <body>
