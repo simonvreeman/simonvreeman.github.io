@@ -62,7 +62,7 @@ const CACHE_HINTS = { ttlMs: CACHEABLE_TTL_MS, cacheScope: "public" };
 
 // Pages on this site (kept in sync with the WebMCP catalog in index.html).
 const CATALOG = [
-  { title: "Simon Vreeman — Growth & Technical Marketing Advisor", url: "https://vreeman.com/", tags: "home about growth conversion analytics marketing advisor" },
+  { title: "Simon Vreeman — Tech Lead at PromptMarketing", url: "https://vreeman.com/", tags: "home about tech lead promptmarketing geo ai search growth conversion analytics marketing" },
   { title: "List of CRO Tools", url: "https://vreeman.com/cro", tags: "cro conversion rate optimization experimentation ab testing tools" },
   { title: "Experiment Hypothesis Builder", url: "https://vreeman.com/hypothesis", tags: "cro experiment hypothesis ab test builder" },
   { title: "GA4 UTM Campaign URL Builder", url: "https://vreeman.com/utm", tags: "utm campaign url google analytics ga4 tracking source medium" },
