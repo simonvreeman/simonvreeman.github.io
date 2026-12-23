@@ -145,12 +145,12 @@
 - [The Stoic Warrior's Triad: Tranquility, Fearlessness and Freedom - James Stockdale](https://vreeman.com/stockdale/stoic-warriors-triad)
 - [Master of My Fate: A Stoic Philosopher in a Hanoi Prison - James Stockdale](https://vreeman.com/stockdale/master-of-my-fate)
 - [The Man in the Arena by Theodore Roosevelt](https://vreeman.com/roosevelt/)
-- [Poems: Baudelaire, Henley, Kipling and Cavafy](https://vreeman.com/poems)
-- [Invictus by William Ernest Henley](https://vreeman.com/invictus)
-- [If— by Joseph Rudyard Kipling](https://vreeman.com/if)
-- [Experiment by Cole Porter](https://vreeman.com/experiment)
-- [Get Drunk by Charles Baudelaire](https://vreeman.com/drunk)
-- [Ithaka by Constantine P. Cavafy](https://vreeman.com/ithaca)
+- [Poems: Baudelaire, Henley, Kipling and Cavafy](https://vreeman.com/poems/)
+- [Invictus by William Ernest Henley](https://vreeman.com/poems/invictus)
+- [If— by Joseph Rudyard Kipling](https://vreeman.com/poems/if)
+- [Experiment by Cole Porter](https://vreeman.com/poems/experiment)
+- [Get Drunk by Charles Baudelaire](https://vreeman.com/poems/drunk)
+- [Ithaka by Constantine P. Cavafy](https://vreeman.com/poems/ithaca)
 
 ## Open Knowledge Format
 - [OKF knowledge bundle (Stoic library, for AI agents)](https://vreeman.com/okf/)

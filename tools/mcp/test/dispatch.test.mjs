@@ -145,7 +145,7 @@ test('search_content is byte-for-byte what it was before search_meditations exis
   const res = await call('search_content', { query: 'Invictus' });
   assert.equal(
     res.result.content[0].text,
-    '1 result for "invictus":\n• Invictus — William Ernest Henley — https://vreeman.com/invictus'
+    '1 result for "invictus":\n• Invictus — William Ernest Henley — https://vreeman.com/poems/invictus'
   );
   assert.equal(res.result.isError, false);
 });
