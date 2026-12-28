@@ -10,6 +10,7 @@
 :root {
   color-scheme: dark light;
   --eigengrau: oklch(0.20 0.01 285.06);
+  --blue-darker: oklch(0.42 0.14 255.84);
   --blue-dark: oklch(0.52 0.18 255.84);
   --blue-light: oklch(0.67 0.18 251.85);
   --blue-lighter: oklch(0.77 0.13 244.77);
@@ -33,7 +34,7 @@
   background-color: var(--blue-lighter);
 }
 :focus {
-  outline: 3px solid var(--blue-lighter);
+  outline: 3px solid light-dark(var(--blue-dark), var(--blue-lighter));
   outline-offset: 1px;
 }
 @view-transition {
@@ -95,7 +96,7 @@ a {
   touch-action: manipulation;
 }
 a:active, a:focus, a:hover {
-  color: var(--blue-light);
+  color: var(--blue-darker);
 }
 .return, .fixed, abbr[title], h1 a, h2 a, h3 a, h4 a, h5 a {
   text-decoration: none;
@@ -219,6 +220,9 @@ footer {
   }
   hr {
     border-top: 1px solid var(--white);
+  }
+  td, th {
+    border: 1px solid var(--white);
   }
 }
 @media print {

@@ -11,6 +11,7 @@
 :root {
   color-scheme: light dark;
   --eigengrau: oklch(0.20 0.01 285.06);
+  --blue-darker: oklch(0.42 0.14 255.84);
   --blue-dark: oklch(0.52 0.18 255.84);
   --blue-light: oklch(0.67 0.18 251.85);
   --blue-lighter: oklch(0.77 0.13 244.77);
@@ -27,7 +28,7 @@
   accent-color: var(--blue-lighter);
 }
 :focus-visible {
-  outline-color: var(--blue-lighter);
+  outline-color: light-dark(var(--blue-dark), var(--blue-lighter));
 }
 ::selection {
   color: var(--eigengrau);
@@ -41,7 +42,7 @@
   background-color: var(--blue-lighter);
 }
 :focus {
-  outline: 3px solid var(--blue-lighter);
+  outline: 3px solid light-dark(var(--blue-dark), var(--blue-lighter));
   outline-offset: 1px;
 }
 @view-transition {
@@ -83,7 +84,7 @@ header {
 }
 footer {
   margin: 0 auto 10%;
-  font-size: 80%;
+  font-size: 1rem;
 }
 img {
   border-radius: 50%;
@@ -125,9 +126,9 @@ a:not(:is(:hover, :focus)) {
     color-mix(in oklch, currentColor, transparent 75%);
 }
 
-/*a:active, a:focus, a:hover {
-  color: var(--blue-light);
-}*/
+a:active, a:focus, a:hover {
+  color: var(--blue-darker);
+}
 
 abbr[title] {
   text-decoration: none;
@@ -199,10 +200,10 @@ dt, summary {
     word-spacing: .05em;
   }
   a {
-    color: var(--blue-light);
+    color: var(--blue-lighter);
   }
   a:active, a:focus, a:hover {
-    color: var(--blue-dark);
+    color: var(--blue-light);
   }
 }
 </style>

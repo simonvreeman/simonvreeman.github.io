@@ -1,6 +1,30 @@
 <html>
   <head>
     <title>Statistical significance calculator (JavaScript chi-squared test)</title>
+    <style>
+      :root {
+        color-scheme: light dark;
+        --eigengrau: oklch(0.20 0.01 285.06);
+        --blue-darker: oklch(0.42 0.14 255.84);
+        --blue-dark: oklch(0.52 0.18 255.84);
+        --blue-light: oklch(0.67 0.18 251.85);
+        --blue-lighter: oklch(0.77 0.13 244.77);
+      }
+      :focus {
+        outline: 3px solid light-dark(var(--blue-dark), var(--blue-lighter));
+        outline-offset: 1px;
+      }
+      body {
+        background-color: light-dark(oklch(1.00 0.00 none), var(--eigengrau));
+        color: light-dark(var(--eigengrau), oklch(1.00 0.00 none));
+      }
+      a {
+        color: light-dark(var(--blue-dark), var(--blue-lighter));
+      }
+      a:active, a:focus, a:hover {
+        color: light-dark(var(--blue-darker), var(--blue-light));
+      }
+    </style>
   </head>
 <body onclick="doit()">
   <h1>Statistical significance calculator</h1>
@@ -34,10 +58,10 @@
 <div id="output" onclick="doit()" style="height: 5.75em"></div>
 
 <p><em>Just so you know...</em><br />
-<strong style='color: #a00'>89%</strong> or less could just be a fluke<br />
-<strong style='color: #aa0'>90%</strong> is pretty good for a rough sense<br />
-<strong style='color: #0a0'>95%</strong> is good enough for academic publishing<br />
-<strong style='color: #0d0'>99%</strong> or higher is <em>awesome</em>
+<strong style='color: light-dark(oklch(0.4634 0.1902 29.23), oklch(0.70 0.20 32.31))'>89%</strong> or less could just be a fluke<br />
+<strong style='color: oklch(0.7144 0.1557 109.77)'>90%</strong> is pretty good for a rough sense<br />
+<strong style='color: oklch(0.6394 0.2176 142.50)'>95%</strong> is good enough for academic publishing<br />
+<strong style='color: oklch(0.7777 0.2646 142.50)'>99%</strong> or higher is <em>awesome</em>
 </p>
 
 <p><small>...but this is all assuming you set up the experiment correctly.</small></p>
@@ -217,19 +241,19 @@ function doit(){
   after = " chance that the difference isn't just due to chance.</p><p><small>In other words, while it looks like Group " + bigger_group + " did better, " + trimfloat((1-result)*100, 2) + "% of the time that will just be a coincidence.</small></p>"
 
   if (v('n1') < v('x1') || v('n2') < v('x2')) {
-    output = "<strong style='color: #f00'>Oops:</strong> I think you got your <strong>Sample</strong> and your <strong>Number affected</strong> mixed up. <a href='javascript:flipit()'>Want me to flip them for you?</a>"
+    output = "<strong style='color: oklch(0.6280 0.2577 29.23)'>Oops:</strong> I think you got your <strong>Sample</strong> and your <strong>Number affected</strong> mixed up. <a href='javascript:flipit()'>Want me to flip them for you?</a>"
   } else if (isNaN(result)) {
     output = "Please enter your test data above."
   } else if ( result < .5 ) {
-    output = "Dude, there's only a <strong style='color: #f00'>" + niceresult + "%</strong>" + after;
+    output = "Dude, there's only a <strong style='color: oklch(0.6280 0.2577 29.23)'>" + niceresult + "%</strong>" + after;
   } else if (result < .9) {
-    output = "Hmm, there's only a <strong style='color: #a00'>" + niceresult + "%</strong>" + after;
+    output = "Hmm, there's only a <strong style='color: light-dark(oklch(0.4634 0.1902 29.23), oklch(0.70 0.20 32.31))'>" + niceresult + "%</strong>" + after;
   } else if ( result < .95) {
-    output = "Nice, there's a <strong style='color: #aa0'>" + niceresult + "%</strong>" + after;
+    output = "Nice, there's a <strong style='color: oklch(0.7144 0.1557 109.77)'>" + niceresult + "%</strong>" + after;
   } else if ( result < .99) {
-    output = "Yay! There's a <strong style='color: #0a0'>" + niceresult + "%</strong>" + after;
+    output = "Yay! There's a <strong style='color: oklch(0.6394 0.2176 142.50)'>" + niceresult + "%</strong>" + after;
   } else if ( result < 1.1) {
-    output = "<em>W00t!</em> There's a <strong style='color: #0d0'>" + niceresult + "%</strong>" + after;
+    output = "<em>W00t!</em> There's a <strong style='color: oklch(0.7777 0.2646 142.50)'>" + niceresult + "%</strong>" + after;
   } else {
     output = result;
   }

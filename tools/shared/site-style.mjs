@@ -13,6 +13,7 @@ export const SITE_STYLE = `
 :root {
   color-scheme: light dark;
   --eigengrau: oklch(0.20 0.01 285.06);
+  --blue-darker: oklch(0.42 0.14 255.84);
   --blue-dark: oklch(0.52 0.18 255.84);
   --blue-light: oklch(0.67 0.18 251.85);
   --blue-lighter: oklch(0.77 0.13 244.77);
@@ -22,8 +23,8 @@ export const SITE_STYLE = `
   --monospace: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Roboto Mono", "Liberation Mono", "Courier New", monospace;
   accent-color: var(--blue-lighter);
 }
-:focus-visible { outline-color: var(--blue-lighter); }
-:focus { outline: 3px solid var(--blue-lighter); outline-offset: 1px; }
+:focus-visible { outline-color: light-dark(var(--blue-dark), var(--blue-lighter)); }
+:focus { outline: 3px solid light-dark(var(--blue-dark), var(--blue-lighter)); outline-offset: 1px; }
 ::selection { color: var(--eigengrau); background-color: var(--blue-light); }
 ::marker { color: var(--blue-dark); }
 html {
@@ -57,14 +58,15 @@ a {
 a:not(:is(:hover, :focus)) {
   text-decoration-color: color-mix(in oklch, currentColor, transparent 75%);
 }
+a:active, a:focus, a:hover { color: var(--blue-darker); }
 code { font-family: var(--monospace); font-size: 1rem; }
 hr { border: 0; border-top: 1px solid var(--gray); height: 0; overflow: visible; }
 dt, summary { font-weight: 700; }
 .muted { color: color-mix(in oklch, currentColor, transparent 35%); font-size: .85em; }
 @media (prefers-color-scheme: dark) {
   body { background-color: var(--eigengrau); color: oklch(1.00 0.00 none); word-spacing: .05em; }
-  a { color: var(--blue-light); }
-  a:active, a:focus, a:hover { color: var(--blue-dark); }
+  a { color: var(--blue-lighter); }
+  a:active, a:focus, a:hover { color: var(--blue-light); }
 }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }

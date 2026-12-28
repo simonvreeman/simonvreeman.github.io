@@ -12,6 +12,7 @@
 :root {
   color-scheme: dark light;
   --eigengrau: oklch(0.20 0.01 285.06);
+  --blue-darker: oklch(0.42 0.14 255.84);
   --blue-dark: oklch(0.52 0.18 255.84);
   --blue-light: oklch(0.67 0.18 251.85);
   --blue-lighter: oklch(0.77 0.13 244.77);
@@ -34,7 +35,7 @@
   background-color: var(--blue-lighter);
 }
 :focus {
-  outline: 3px solid var(--blue-lighter);
+  outline: 3px solid light-dark(var(--blue-dark), var(--blue-lighter));
   outline-offset: 1px;
 }
 @view-transition {
@@ -99,7 +100,7 @@ a {
   touch-action: manipulation;
 }
 a:active, a:focus, a:hover {
-  color: var(--blue-light);
+  color: var(--blue-darker);
 }
 .return, .fixed, abbr[title], h1 a, h2 a, h3 a, h4 a, h5 a {
   text-decoration: none;
@@ -207,14 +208,14 @@ footer {
   left: -9999px;
   z-index: 999;
   padding: 1em;
-  background-color: black;
-  color: white;
+  background-color: oklch(0.00 0.00 none);
+  color: oklch(1.00 0.00 none);
   opacity: 0;
 }
 .skip-to-main-content-link:focus {
   left: 50%;
   transform: translateX(-50%);
-  color: white;
+  color: oklch(1.00 0.00 none);
   opacity: 1;
 }
 @keyframes progress {
@@ -229,7 +230,7 @@ footer {
   z-index: 10;
   max-width: calc(100vw - 9rem);
   border-radius: .25rem;
-  background: light-dark(rgb(255 255 255 / 95%), oklch(0.20 0.01 285.06 / .96));
+  background: light-dark(oklch(1.00 0.00 none / .95), oklch(0.20 0.01 285.06 / .96));
   font: .875rem/1.4 var(--sans-serif);
 }
 .breadcrumb[hidden], .breadcrumb li[hidden] { display: none; }
@@ -288,7 +289,7 @@ footer {
   padding: 0;
   border: none;
   border-radius: 50%;
-  background-color: rgb(255 255 255 / 35%);
+  background-color: oklch(1.00 0.00 none / .35);
   -webkit-backdrop-filter: saturate(180%) blur(20px);
   backdrop-filter: saturate(180%) blur(20px);
   color: inherit;
@@ -496,12 +497,12 @@ a.heading-link:hover {
   color: inherit;
 }
 .heading-marker {
-  color: var(--blue-dark);
+  color: light-dark(var(--blue-dark), var(--blue-lighter));
 }
 .heading-link:active .heading-marker,
 .heading-link:focus .heading-marker,
 .heading-link:hover .heading-marker {
-  color: var(--blue-light);
+  color: light-dark(var(--blue-darker), var(--blue-light));
 }
 .heading-marker::before {
   content: "#" / "";

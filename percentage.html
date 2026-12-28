@@ -7,6 +7,8 @@
     <style>
       :root {
         --eigengrau: oklch(0.20 0.01 285.06);
+        --blue-dark: oklch(0.52 0.18 255.84);
+        --blue-lighter: oklch(0.77 0.13 244.77);
         --racing-green: oklch(0.33 0.08 157.01);
         --serif: ui-serif, -apple-system-ui-serif, Palatino, Georgia, Cambria, "Times New Roman", Times, serif;
         --sans-serif: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
@@ -14,8 +16,13 @@
         --rounded: ui-rounded;
         color-scheme: dark light;
       }
+      :focus {
+        outline: 3px solid light-dark(var(--blue-dark), var(--blue-lighter));
+        outline-offset: 1px;
+      }
       body {
-        color: var(--eigengrau);
+        background-color: light-dark(oklch(1.00 0.00 none), var(--eigengrau));
+        color: light-dark(var(--eigengrau), oklch(1.00 0.00 none));
         font: 1rem/1.2 var(--monospace);
       }
     </style>
@@ -69,12 +76,12 @@ function calculate(e) {
       , c = t[1].value.replace(",", ".")
       , n = 0
       , r = !1;
-    if (t[0].style.background = "#fff",
-    t[1].style.background = "#fff",
+    if (t[0].style.background = "",
+    t[1].style.background = "",
     t[2].value = "",
-    isNumber(a) || (t[0].style.background = "#fee",
+    isNumber(a) || (t[0].style.background = "light-dark(oklch(0.9626 0.0185 17.48), oklch(0.35 0.10 17.48))",
     r = !0),
-    isNumber(c) || (t[1].style.background = "#fee",
+    isNumber(c) || (t[1].style.background = "light-dark(oklch(0.9626 0.0185 17.48), oklch(0.35 0.10 17.48))",
     r = !0),
     r)
         return !1;

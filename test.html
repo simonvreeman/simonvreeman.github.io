@@ -1,6 +1,22 @@
 <html>
 <head>
   <title></title>
+  <style>
+    :root {
+      color-scheme: light dark;
+      --eigengrau: oklch(0.20 0.01 285.06);
+      --blue-dark: oklch(0.52 0.18 255.84);
+      --blue-lighter: oklch(0.77 0.13 244.77);
+    }
+    :focus {
+      outline: 3px solid light-dark(var(--blue-dark), var(--blue-lighter));
+      outline-offset: 1px;
+    }
+    body {
+      background-color: light-dark(oklch(1.00 0.00 none), var(--eigengrau));
+      color: light-dark(var(--eigengrau), oklch(1.00 0.00 none));
+    }
+  </style>
 </head>
 <body>
   <p>Hello AI!</p>
