@@ -20,6 +20,7 @@
     --lyric-hover-background: var(--flag-beige);
     --lyric-hover-color: var(--flag-dark-green);
     accent-color: var(--flag-green);
+    --serif: ui-serif, -apple-system-ui-serif, Palatino, Georgia, Cambria, "Times New Roman", Times, serif;
   }
   @media (prefers-color-scheme: dark) {
     :root {
@@ -29,7 +30,7 @@
     }
   }
   * {
-    font-family: "New York", -apple-system-ui-serif, ui-serif, Palatino, Georgia, Cambria, "Times New Roman", Times, serif;
+    font-family: var(--serif);
     -webkit-font-smoothing: subpixel-antialiased;
     text-rendering: optimizeLegibility;
   }

@@ -10,12 +10,13 @@
 <style>
 :root {
   color-scheme: light dark;
+  --serif: ui-serif, -apple-system-ui-serif, Palatino, Georgia, Cambria, "Times New Roman", Times, serif;
 }
 @view-transition {
   navigation: auto;
 }
 * {
-  font-family: "New York", -apple-system-ui-serif, ui-serif, Palatino, Georgia, Cambria, "Times New Roman", Times, serif;
+  font-family: var(--serif);
   -webkit-font-smoothing: subpixel-antialiased;
   text-rendering: optimizeLegibility;
 }
