@@ -79,6 +79,9 @@
       fieldset, input, textarea {
         margin-bottom: 1.5em;
       }
+      input:user-invalid {
+        border: 2px dashed oklch(0.63 0.26 29.23);
+      }
       label > p {
         margin: 0;
       }
@@ -101,9 +104,6 @@
         input, select, textarea {
           background-color: var(--eigengrau);
           color: var(--white);
-        }
-        input:invalid {
-          border: 5px dashed oklch(0.63 0.26 29.23);
         }
       }
       #wrapper {
