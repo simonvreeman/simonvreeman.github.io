@@ -34,8 +34,8 @@
         background-color: light-dark(oklch(1.00 0.00 none), var(--eigengrau));
         color: light-dark(var(--eigengrau), var(--white));
         margin: 1% auto;
-        padding: 0 3%;
-        max-width: 30em;
+        padding: 0 calc(3% + 8px);
+        max-width: 33.75rem;
         font: 1.125em/1.618 var(--sans-serif);
       }
       footer {
@@ -88,6 +88,11 @@
     <style>
       .kge-search-picker {
         width: 490px;
+        min-width: 0;
+        max-width: 80vw;
+      }
+      .kge-search-picker .kge-search-picker-list {
+        min-width: 0;
       }
     </style>
     <script type="text/javascript" src="https://www.gstatic.com/knowledge/kgsearch/widget/1.0/widget.min.js"></script>
