@@ -238,29 +238,60 @@ footer {
     page-break-before: always;
   }
 }
+.breadcrumb {
+  margin-block-start: 1.5rem;
+}
+.breadcrumb a {
+  color: color-mix(in oklch, currentColor 75%, transparent);
+  text-decoration: none;
+}
+.breadcrumb a:hover, .breadcrumb a:focus-visible {
+  color: light-dark(var(--blue-dark), var(--blue-lighter));
+  text-decoration: underline;
+}
+.breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1rem;
+}
+.breadcrumb li + li::before {
+  content: "›" / "";
+  margin-inline-end: 0.5em;
+}
+.breadcrumb [aria-current="page"] {
+  color: inherit;
+  font-weight: bold;
+  text-decoration: none;
+}
 </style>
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://gtm.vreeman.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-WKSDWK');</script>
     <link rel="canonical" href="https://vreeman.com/roosevelt/">
     <link rel="alternate" href="https://vreeman.com/roosevelt/" hreflang="x-default">
     <link rel="alternate" href="https://vreeman.com/roosevelt/" hreflang="en">
     <meta name="robots" content="index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large">
-    <meta name="description" content="">
+    <meta name="description" content="Read Citizenship in a Republic, the speech Theodore Roosevelt gave at the Sorbonne in Paris on April 23, 1910, known for its passage The Man in the Arena.">
     <meta name="keywords" content="Theodore Roosevelt, stoicism, philosophy">
+    <meta name="author" content="Theodore Roosevelt">
     <link rel="webmention" href="https://webmention.io/vreeman.com/webmention">
     <link rel="pingback" href="https://webmention.io/vreeman.com/xmlrpc">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@vreeman">
     <meta name="twitter:creator" content="@vreeman">
-    <meta name="twitter:title" content="">
-    <meta name="twitter:description" content="">
-    <meta name="twitter:image" content="">
-    <meta property="og:type" content="books.book">
+    <meta name="twitter:title" content="The Man in the Arena by Theodore Roosevelt">
+    <meta name="twitter:description" content="Read Citizenship in a Republic, the speech Theodore Roosevelt gave at the Sorbonne in Paris on April 23, 1910, known for its passage The Man in the Arena.">
+    <meta name="twitter:image" content="https://vreeman.com/img/tile-wide.png">
+    <meta property="og:type" content="article">
     <meta property="og:site_name" content="Vreeman.com">
-    <meta property="og:title" content="">
+    <meta property="og:title" content="The Man in the Arena by Theodore Roosevelt">
     <meta property="og:url" content="https://vreeman.com/roosevelt/">
-    <meta property="og:description" content="">
-    <meta property="og:image" content="">
-    <meta property="og:image:secure_url" content="">
+    <meta property="og:description" content="Read Citizenship in a Republic, the speech Theodore Roosevelt gave at the Sorbonne in Paris on April 23, 1910, known for its passage The Man in the Arena.">
+    <meta property="og:image" content="https://vreeman.com/img/tile-wide.png">
+    <meta property="og:image:secure_url" content="https://vreeman.com/img/tile-wide.png">
 <script type="application/ld+json">
   {
     "@context": "https://schema.org/",
@@ -287,6 +318,24 @@ footer {
           "http://www.wikidata.org/entity/Q33866",
           "https://en.wikipedia.org/wiki/Theodore_Roosevelt"
         ]
+      },
+      {
+        "@id": "https://vreeman.com/roosevelt/#breadcrumb",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://vreeman.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "The Man in the Arena",
+            "item": "https://vreeman.com/roosevelt/"
+          }
+        ]
       }
     ]
   }
@@ -294,9 +343,16 @@ footer {
   </head>
   <body>
     <noscript><iframe src="https://gtm.vreeman.com/ns.html?id=GTM-WKSDWK" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <nav class="breadcrumb" aria-label="Breadcrumbs">
+      <ol>
+        <li><a href="https://vreeman.com/">Home</a></li>
+        <li><a href="https://vreeman.com/roosevelt/" aria-current="page">The Man in the Arena</a></li>
+      </ol>
+    </nav>
     <header id="header">
       <h1>Citizenship in a Republic - <em>"The Man in the Arena"</em></h1>
       <h2>Theodore Roosevelt</h2>
+      <p><a href="#the-man-in-the-arena">Jump to the famous passage ↓</a></p>
     </header>
     <hr>
     <aside>
@@ -311,7 +367,7 @@ footer {
       <p>Today I shall speak to you on the subject of individual citizenship, the one subject of vital importance to you, my hearers, and to me and my countrymen, because you and we are great citizens of great democratic republics. A democratic republic such as ours—an effort to realize in its full sense government by, of, and for the people—represents the most gigantic of all possible social experiments, the one fraught with great responsibilities alike for good and evil. The success of republics like yours and like ours means the glory, and our failure the despair, of mankind; and for you and for us the question of the quality of the individual citizen is supreme. Under other forms of government, under the rule of one man or very few men, the quality of the leaders is all-important. If, under such governments, the quality of the rulers is high enough, then the nations for generations lead a brilliant career, and add substantially to the sum of world achievement, no matter how low the quality of the average citizen; because the average citizen is an almost negligible quantity in working out the final results of that type of national greatness. But with you and us the case is different. With you here, and with us in my own home, in the long run, success or failure will be conditioned upon the way in which the average man, the average woman, does his or her duty, first in the ordinary, every-day affairs of life, and next in those great occasional cries which call for heroic virtues. The average citizen must be a good citizen if our republics are to succeed. The stream will not permanently rise higher than the main source; and the main source of national power and national greatness is found in the average citizenship of the nation. Therefore it behooves us to do our best to see that the standard of the average citizen is kept high; and the average cannot be kept high unless the standard of the leaders is very much higher.</p>
       <p>It is well if a large proportion of the leaders in any republic, in any democracy, are, as a matter of course, drawn from the classes represented in this audience to-day; but only provided that those classes possess the gifts of sympathy with plain people and of devotion to great ideals. You and those like you have received special advantages; you have all of you had the opportunity for mental training; many of you have had leisure; most of you have had a chance for enjoyment of life far greater than comes to the majority of your fellows. To you and your kind much has been given, and from you much should be expected. Yet there are certain failings against which it is especially incumbent that both men of trained and cultivated intellect, and men of inherited wealth and position, should especially guard themselves, because to these failings they are especially liable; and if yielded to, their—your—chances of useful service are at an end.</p>
       <p>Let the man of learning, the man of lettered leisure, beware of that queer and cheap temptation to pose to himself and to others as a cynic, as the man who has outgrown emotions and beliefs, the man to whom good and evil are as one. The poorest way to face life is to face it with a sneer. There are many men who feel a kind of twisted pride in cynicism; there are many who confine themselves to criticism of the way others do what they themselves dare not even attempt. There is no more unhealthy being, no man less worthy of respect, than he who either really holds, or feigns to hold, an attitude of sneering disbelief toward all that is great and lofty, whether in achievement or in that noble effort which, even if it fails, comes second to achievement. A cynical habit of thought and speech, a readiness to criticize work which the critic himself never tries to perform, an intellectual aloofness which will not accept contact with life’s realities—all these are marks, not as the possessor would fain to think, of superiority, but of weakness. They mark the men unfit to bear their part painfully in the stern strife of living, who seek, in the affectation of contempt for the achievement of others, to hide from others and from themselves their own weakness. The role is easy; there is none easier, save only the role of the man who sneers alike at both criticism and performance.</p>
-      <p><b>It is not the critic who counts; not the man who points out how the strong man stumbles, or where the doer of deeds could have done them better. The credit belongs to the man who is actually in the arena, whose face is marred by dust and sweat and blood; who strives valiantly; who errs, who comes short again and again, because there is no effort without error and shortcoming; but who does actually strive to do the deeds; who knows the great enthusiasms, the great devotions; who spends himself in a worthy cause; who at the best knows in the end the triumph of high achievement, and who at the worst, if he fails, at least fails while daring greatly, so that his place shall never be with those cold and timid souls who neither know victory nor defeat. Shame on the man of cultivated taste who permits refinement to develop into fastidiousness that unfits him for doing the rough work of a workaday world.</b> Among the free peoples who govern themselves there is but a small field of usefulness open for the men of cloistered life who shrink from contact with their fellows. Still less room is there for those who deride or slight what is done by those who actually bear the brunt of the day; nor yet for those others who always profess that they would like to take action, if only the conditions of life were not exactly what they actually are. The man who does nothing cuts the same sordid figure in the pages of history, whether he be cynic, or fop, or voluptuary. There is little use for the being whose tepid soul knows nothing of the great and generous emotion, of the high pride, the stern belief, the lofty enthusiasm, of the men who quell the storm and ride the thunder. Well for these men if they succeed; well also, though not so well, if they fail, given only that they have nobly ventured, and have put forth all their heart and strength. It is war-worn Hotspur, spent with hard fighting, he of the many errors and the valiant end, over whose memory we love to linger, not over the memory of the young lord who “but for the vile guns would have been a valiant soldier.”</p>
+      <p id="the-man-in-the-arena"><b>It is not the critic who counts; not the man who points out how the strong man stumbles, or where the doer of deeds could have done them better. The credit belongs to the man who is actually in the arena, whose face is marred by dust and sweat and blood; who strives valiantly; who errs, who comes short again and again, because there is no effort without error and shortcoming; but who does actually strive to do the deeds; who knows the great enthusiasms, the great devotions; who spends himself in a worthy cause; who at the best knows in the end the triumph of high achievement, and who at the worst, if he fails, at least fails while daring greatly, so that his place shall never be with those cold and timid souls who neither know victory nor defeat. Shame on the man of cultivated taste who permits refinement to develop into fastidiousness that unfits him for doing the rough work of a workaday world.</b> Among the free peoples who govern themselves there is but a small field of usefulness open for the men of cloistered life who shrink from contact with their fellows. Still less room is there for those who deride or slight what is done by those who actually bear the brunt of the day; nor yet for those others who always profess that they would like to take action, if only the conditions of life were not exactly what they actually are. The man who does nothing cuts the same sordid figure in the pages of history, whether he be cynic, or fop, or voluptuary. There is little use for the being whose tepid soul knows nothing of the great and generous emotion, of the high pride, the stern belief, the lofty enthusiasm, of the men who quell the storm and ride the thunder. Well for these men if they succeed; well also, though not so well, if they fail, given only that they have nobly ventured, and have put forth all their heart and strength. It is war-worn Hotspur, spent with hard fighting, he of the many errors and the valiant end, over whose memory we love to linger, not over the memory of the young lord who “but for the vile guns would have been a valiant soldier.”</p>
       <p>France has taught many lessons to other nations: surely one of the most important lessons is the lesson her whole history teaches, that a high artistic and literary development is compatible with notable leadership in arms and statecraft. The brilliant gallantry of the French soldier has for many centuries been proverbial; and during these same centuries at every court in Europe the “freemasons of fashion” have treated the French tongue as their common speech; while every artist and man of letters, and every man of science able to appreciate that marvelous instrument of precision, French prose, has turned toward France for aid and inspiration. How long the leadership in arms and letters has lasted is curiously illustrated by the fact that the earliest masterpiece in a modern tongue is the splendid French epic which tells of Roland’s doom and the vengeance of Charlemagne when the lords of the Frankish hosts were stricken at Roncesvalles.</p>
       <p>Let those who have, keep, let those who have not, strive to attain, a high standard of cultivation and scholarship. Yet let us remember that these stand second to certain other things. There is need of a sound body, and even more of a sound mind. But above mind and above body stands character—the sum of those qualities which we mean when we speak of a man’s force and courage, of his good faith and sense of honor. I believe in exercise for the body, always provided that we keep in mind that physical development is a means and not an end. I believe, of course, in giving to all the people a good education. But the education must contain much besides book-learning in order to be really good. We must ever remember that no keenness and subtleness of intellect, no polish, no cleverness, in any way make up for the lack of the great solid qualities. Self-restraint, self-mastery, common sense, the power of accepting individual responsibility and yet of acting in conjunction with others, courage and resolution—these are the qualities which mark a masterful people. Without them no people can control itself, or save itself from being controlled from the outside. I speak to a brilliant assemblage; I speak in a great university which represents the flower of the highest intellectual development; I pay all homage to intellect, and to elaborate and specialized training of the intellect; and yet I know I shall have the assent of all of you present when I add that more important still are the commonplace, every-day qualities and virtues.</p>
       <p>Such ordinary, every-day qualities include the will and the power to work, to fight at need, and to have plenty of healthy children. The need that the average man shall work is so obvious as hardly to warrant insistence. There are a few people in every country so born that they can lead lives of leisure. These fill a useful function if they make it evident that leisure does not mean idleness; for some of the most valuable work needed by civilization is essentially non-remunerative in its character, and of course the people who do this work should in large part be drawn from those to whom remuneration is an object of indifference. But the average man must earn his own livelihood. He should be trained to do so, and should be trained to feel that he occupies a contemptible position if he does not do so; that he is not an object of envy if he is idle, at whichever end of the social scale he stands, but an object of contempt, an object of derision.</p>
