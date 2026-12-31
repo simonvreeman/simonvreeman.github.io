@@ -13,6 +13,7 @@
         --blue-dark: oklch(0.52 0.18 255.84);
         --blue-light: oklch(0.67 0.18 251.85);
         --blue-lighter: oklch(0.77 0.13 244.77);
+        --white: oklch(0.97 0.00 285.23);
         --sans-serif: ui-sans-serif, system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, "Helvetica Neue", "Noto Sans", "Liberation Sans", Arial, sans-serif, "Apple Color Emoji", "Segoe UI Emoji", "Segoe UI Symbol", "Noto Color Emoji";
         --monospace: ui-monospace, SFMono-Regular, "SF Mono", Menlo, Monaco, Consolas, "Roboto Mono", "Liberation Mono", "Courier New", monospace;
       }
@@ -28,7 +29,7 @@
       }
       body {
         background-color: light-dark(oklch(1.00 0.00 none), var(--eigengrau));
-        color: light-dark(var(--eigengrau), oklch(1.00 0.00 none));
+        color: light-dark(var(--eigengrau), var(--white));
         margin: 1% auto;
         padding: 0 3%;
         max-width: 30em;
@@ -71,7 +72,7 @@
         resize: vertical;
       }
       .ActiveUsers b {
-        color: light-dark(var(--eigengrau), oklch(1.00 0.00 none));
+        color: light-dark(var(--eigengrau), var(--white));
       }
       .is-increasing b {
         color: light-dark(oklch(0.5198 0.1769 142.50), oklch(0.68 0.14 155.03));
