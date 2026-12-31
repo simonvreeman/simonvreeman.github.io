@@ -16,6 +16,7 @@
   --blue-light: oklch(0.67 0.18 251.85);
   --blue-lighter: oklch(0.77 0.13 244.77);
   --gray: oklch(0.85 0.00 none);
+  --white: oklch(0.97 0.00 285.23);
   --red: oklch(0.70 0.20 32.31);
   --orange: oklch(0.79 0.17 70.67);
   --blue: oklch(0.65 0.19 253.22);
@@ -196,7 +197,7 @@ dt, summary {
 @media (prefers-color-scheme: dark) {
   body {
     background-color: var(--eigengrau);
-    color: oklch(1.00 0.00 none);
+    color: var(--white);
     word-spacing: .05em;
   }
   a {
@@ -287,6 +288,7 @@ dt, summary {
     <link rel="micropub" href="https://vreeman.com/micropub">
     <link rel="ai-catalog" href="https://vreeman.com/.well-known/ai-catalog.json">
     <link rel="describedby" href="https://vreeman.com/llms.txt" type="text/markdown">
+    <link rel="site.standard.publication" href="at://did:plc:roymtx6qv4vft42kew3e3rlr/site.standard.publication/3n5xettr7q7h7">
 <script type="application/ld+json">
 {
   "@context": "http://schema.org",
