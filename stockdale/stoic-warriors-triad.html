@@ -236,31 +236,60 @@ footer {
     page-break-before: always;
   }
 }
+.breadcrumb {
+  margin-block-start: 1.5rem;
+}
+.breadcrumb a {
+  color: color-mix(in oklch, currentColor 75%, transparent);
+  text-decoration: none;
+}
+.breadcrumb a:hover, .breadcrumb a:focus-visible {
+  color: light-dark(var(--blue-dark), var(--blue-lighter));
+  text-decoration: underline;
+}
+.breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1rem;
+}
+.breadcrumb li + li::before {
+  content: "›" / "";
+  margin-inline-end: 0.5em;
+}
+.breadcrumb [aria-current="page"] {
+  color: inherit;
+  font-weight: bold;
+  text-decoration: none;
+}
 </style>
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://gtm.vreeman.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-WKSDWK');</script>
     <link rel="canonical" href="https://vreeman.com/stockdale/stoic-warriors-triad">
     <link rel="alternate" href="https://vreeman.com/stockdale/stoic-warriors-triad" hreflang="x-default">
     <link rel="alternate" href="https://vreeman.com/stockdale/stoic-warriors-triad" hreflang="en">
     <meta name="robots" content="index, follow, max-snippet:-1, max-video-preview:-1, max-image-preview:large">
-    <meta name="description" content="">
+    <meta name="description" content="James Stockdale's 1995 lecture to Marine officers at Quantico on Epictetus, Stoicism, and the warrior's triad of tranquility, fearlessness and freedom.">
     <meta name="keywords" content="james stockdale, epictetus, stoicism, philosophy">
+    <meta name="author" content="James B. Stockdale">
     <link rel="webmention" href="https://webmention.io/vreeman.com/webmention">
     <link rel="pingback" href="https://webmention.io/vreeman.com/xmlrpc">
     <meta name="twitter:card" content="summary_large_image">
     <meta name="twitter:site" content="@vreeman">
     <meta name="twitter:creator" content="@vreeman">
-    <meta name="twitter:title" content="">
-    <meta name="twitter:description" content="">
-    <meta name="twitter:image" content="">
-    <meta property="og:type" content="books.book">
-    <meta property="books:isbn" content="">
-    <meta property="books:author" content="">
+    <meta name="twitter:title" content="The Stoic Warrior's Triad by James Stockdale">
+    <meta name="twitter:description" content="James Stockdale's 1995 lecture to Marine officers at Quantico on Epictetus, Stoicism, and the warrior's triad of tranquility, fearlessness and freedom.">
+    <meta name="twitter:image" content="https://vreeman.com/img/tile-wide.png">
+    <meta property="og:type" content="article">
     <meta property="og:site_name" content="Vreeman.com">
-    <meta property="og:title" content="">
+    <meta property="og:title" content="The Stoic Warrior's Triad by James Stockdale">
     <meta property="og:url" content="https://vreeman.com/stockdale/stoic-warriors-triad">
-    <meta property="og:description" content="">
-    <meta property="og:image" content="">
-    <meta property="og:image:secure_url" content="">
+    <meta property="og:description" content="James Stockdale's 1995 lecture to Marine officers at Quantico on Epictetus, Stoicism, and the warrior's triad of tranquility, fearlessness and freedom.">
+    <meta property="og:image" content="https://vreeman.com/img/tile-wide.png">
+    <meta property="og:image:secure_url" content="https://vreeman.com/img/tile-wide.png">
 <script type="application/ld+json">
   {
     "@context": "https://schema.org/",
@@ -273,6 +302,30 @@ footer {
           "http://www.wikidata.org/entity/Q496264",
           "https://en.wikipedia.org/wiki/James_Stockdale"
         ]
+      },
+      {
+        "@id": "https://vreeman.com/stockdale/stoic-warriors-triad#breadcrumb",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://vreeman.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "James Stockdale",
+            "item": "https://vreeman.com/stockdale/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 3,
+            "name": "The Stoic Warrior's Triad",
+            "item": "https://vreeman.com/stockdale/stoic-warriors-triad"
+          }
+        ]
       }
     ]
   }
@@ -280,6 +333,13 @@ footer {
   </head>
   <body>
     <noscript><iframe src="https://gtm.vreeman.com/ns.html?id=GTM-WKSDWK" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <nav class="breadcrumb" aria-label="Breadcrumbs">
+      <ol>
+        <li><a href="https://vreeman.com/">Home</a></li>
+        <li><a href="https://vreeman.com/stockdale/">James Stockdale</a></li>
+        <li><a href="https://vreeman.com/stockdale/stoic-warriors-triad" aria-current="page">The Stoic Warrior's Triad</a></li>
+      </ol>
+    </nav>
     <header id="header">
       <h1>The Stoic Warrior's Triad: Tranquility, Fearlessness and Freedom</h1>
       <h2>James Stockdale</h2>

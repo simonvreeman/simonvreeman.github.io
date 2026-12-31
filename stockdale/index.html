@@ -236,6 +236,36 @@ footer {
     page-break-before: always;
   }
 }
+.breadcrumb {
+  margin-block-start: 1.5rem;
+}
+.breadcrumb a {
+  color: color-mix(in oklch, currentColor 75%, transparent);
+  text-decoration: none;
+}
+.breadcrumb a:hover, .breadcrumb a:focus-visible {
+  color: light-dark(var(--blue-dark), var(--blue-lighter));
+  text-decoration: underline;
+}
+.breadcrumb ol {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.5em;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+  font-size: 1rem;
+}
+.breadcrumb li + li::before {
+  content: "›" / "";
+  margin-inline-end: 0.5em;
+}
+.breadcrumb [aria-current="page"] {
+  color: inherit;
+  font-weight: bold;
+  text-decoration: none;
+}
 </style>
     <script>(function(w,d,s,l,i){w[l]=w[l]||[];w[l].push({'gtm.start':new Date().getTime(),event:'gtm.js'});var f=d.getElementsByTagName(s)[0],j=d.createElement(s),dl=l!='dataLayer'?'&l='+l:'';j.async=true;j.src='https://gtm.vreeman.com/gtm.js?id='+i+dl;f.parentNode.insertBefore(j,f);})(window,document,'script','dataLayer','GTM-WKSDWK');</script>
     <link rel="canonical" href="https://vreeman.com/stockdale/">
@@ -274,6 +304,9 @@ footer {
         "about": {
           "@id": "#author"
         },
+        "breadcrumb": {
+          "@id": "https://vreeman.com/stockdale/#breadcrumb"
+        },
         "mainEntity": {
           "@type": "ItemList",
           "itemListElement": [
@@ -311,6 +344,24 @@ footer {
           "http://www.wikidata.org/entity/Q496264",
           "https://en.wikipedia.org/wiki/James_Stockdale"
         ]
+      },
+      {
+        "@id": "https://vreeman.com/stockdale/#breadcrumb",
+        "@type": "BreadcrumbList",
+        "itemListElement": [
+          {
+            "@type": "ListItem",
+            "position": 1,
+            "name": "Home",
+            "item": "https://vreeman.com/"
+          },
+          {
+            "@type": "ListItem",
+            "position": 2,
+            "name": "James Stockdale",
+            "item": "https://vreeman.com/stockdale/"
+          }
+        ]
       }
     ]
   }
@@ -318,6 +369,12 @@ footer {
   </head>
   <body>
     <noscript><iframe src="https://gtm.vreeman.com/ns.html?id=GTM-WKSDWK" height="0" width="0" style="display:none;visibility:hidden"></iframe></noscript>
+    <nav class="breadcrumb" aria-label="Breadcrumbs">
+      <ol>
+        <li><a href="https://vreeman.com/">Home</a></li>
+        <li><a href="https://vreeman.com/stockdale/" aria-current="page">James Stockdale</a></li>
+      </ol>
+    </nav>
     <header id="header">
       <h1>James B. Stockdale</h1>
       <h2>Essays and lectures on Stoicism</h2>
