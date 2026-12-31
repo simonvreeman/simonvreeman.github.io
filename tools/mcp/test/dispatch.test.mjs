@@ -57,6 +57,19 @@ test('search_content still works', async () => {
   assert.match(res.result.content[0].text, /vreeman\.com\/utm/);
 });
 
+test('search_content finds the homepage by name and current employer', async () => {
+  for (const query of ['simon vreeman', 'promptmarketing']) {
+    const res = await call('search_content', { query });
+    assert.equal(res.result.isError, false);
+    assert.ok(
+      res.result.content[0].text.split('\n').includes(
+        '• Simon Vreeman — Tech Lead at PromptMarketing — https://vreeman.com/',
+      ),
+      `Expected the updated homepage for "${query}"`,
+    );
+  }
+});
+
 test('an unknown tool is a JSON-RPC error', async () => {
   const res = await call('nope', { query: 'x' });
   assert.equal(res.error.code, -32602);
