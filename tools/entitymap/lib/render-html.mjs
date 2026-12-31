@@ -61,11 +61,6 @@ export function renderHtml(doc) {
   // Spec §9.1: reference the machine-readable companion via rel="alternate".
   out.push(`<link rel="alternate" type="application/json" href="${esc(jsonUrl)}">`);
   out.push(`<style>${SITE_STYLE}
-section { margin: 1.5rem 0; padding-top: 1rem; border-top: 1px solid color-mix(in oklch, currentColor, transparent 80%); }
-blockquote { margin: .5rem 0; padding-left: 1rem; border-left: 3px solid color-mix(in oklch, currentColor, transparent 70%); }
-.type { color: color-mix(in oklch, currentColor, transparent 35%); font-size: .85em; }
-cite { color: color-mix(in oklch, currentColor, transparent 35%); font-size: .85em; }
-ul { margin: .3rem 0; }
 </style>`);
   out.push('</head>');
   out.push('<body>');
@@ -73,14 +68,14 @@ ul { margin: .3rem 0; }
   // Plain-text attribution: keep the publisher identity in readable text, not only in attributes.
   out.push(`<h1>EntityMap for ${esc(pub.name)}</h1>`);
   out.push(`<p>This EntityMap is published by ${esc(pub.name)} (${esc(pub.url)}). It declares the entities this site is authoritative about, how they relate, and where the supporting evidence lives. Machine-readable version: <a href="${esc(jsonUrl)}">entitymap.json</a>.</p>`);
-  out.push(`<p>Version ${esc(doc.version)} · generated ${esc(doc.generated)} · ${esc(String(entities.length))} entities · publisher: ${esc(pub.name)}.</p>`);
+  out.push(`<p class="muted">Version ${esc(doc.version)} · generated ${esc(doc.generated)} · ${esc(String(entities.length))} entities · publisher: ${esc(pub.name)}.</p>`);
 
   for (const e of entities) {
     out.push(e.entityId ? `<section id="${anchor(e.entityId)}">` : '<section>');
     out.push(`<h2>${esc(e.name)}</h2>`);
     // Spec §9.2: embed per-entity JSON-LD (data block, not an executable script).
     out.push(jsonLdScript(e));
-    out.push(`<p class="type">${esc(e['@type'])}${e.entityId ? ` · ${esc(e.entityId)}` : ''}</p>`);
+    out.push(`<p class="muted">${esc(e['@type'])}${e.entityId ? ` · ${esc(e.entityId)}` : ''}</p>`);
     if (e.description) out.push(`<p>${esc(e.description)}</p>`);
     const sameAs = Array.isArray(e.sameAs) ? e.sameAs : (e.sameAs ? [e.sameAs] : []);
     if (sameAs.length) out.push(`<p>Same as: ${sameAs.map((u) => `<a href="${esc(u)}">${esc(u)}</a>`).join(', ')}</p>`);

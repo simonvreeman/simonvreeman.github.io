@@ -43,6 +43,7 @@ body {
   text-rendering: geometricPrecision;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-wrap: break-word;
 }
 main { max-width: 44rem; margin: 5% auto 10%; padding: 0 3%; }
 h1 { text-align: center; }
@@ -58,9 +59,13 @@ a:not(:is(:hover, :focus)) {
 }
 a:active, a:focus, a:hover { color: var(--blue-darker); }
 code { font-family: var(--monospace); font-size: 1rem; }
+h2 code { font-size: inherit; }
 hr { border: 0; border-top: 1px solid var(--gray); height: 0; overflow: visible; }
 dt, summary { font-weight: 700; }
-.muted { color: color-mix(in oklch, currentColor, transparent 35%); font-size: .85em; }
+section { margin: 1.5rem 0; padding-top: 1rem; border-top: 1px solid color-mix(in oklch, currentColor, transparent 80%); }
+ul { margin: .5rem 0; padding-left: 1.2rem; }
+blockquote { margin: .5rem 0; padding-left: 1rem; border-left: 3px solid color-mix(in oklch, currentColor, transparent 70%); }
+.muted, cite { color: color-mix(in oklch, currentColor, transparent 35%); font-size: .85em; }
 @media (prefers-color-scheme: dark) {
   body { background-color: var(--eigengrau); color: var(--white); word-spacing: .05em; }
   a { color: var(--blue-lighter); }
@@ -69,14 +74,14 @@ dt, summary { font-weight: 700; }
 @media (prefers-reduced-motion: reduce) {
   html { scroll-behavior: auto; }
 }
-h2 { margin-top: 2rem; }
-ul { padding-left: 1.2rem; }</style>
+</style>
 </head>
 <body>
 <main>
 <h1>Open Knowledge Format bundle</h1>
 <p>An <a href="https://github.com/GoogleCloudPlatform/knowledge-catalog/blob/HEAD/okf/SPEC.md">Open Knowledge Format</a> (OKF v0.1) bundle of the <a href="https://vreeman.com/">Vreeman.com</a> Stoic library — 102 concept documents, generated from the same data as the site&#39;s <a href="https://vreeman.com/entitymap.html">EntityMap</a>.</p>
 <p class="muted">Machine-readable entry point for agents: <a href="index.md"><code>index.md</code></a> — hand an agent that file and it walks the bundle from there. The links below point to the canonical pages for human reading.</p>
+<section>
 <h2>Concepts</h2>
 <p>Core Stoic concepts and doctrines. <a class="muted" href="concepts/index.md">(OKF index)</a></p>
 <ul>
@@ -91,6 +96,8 @@ ul { padding-left: 1.2rem; }</style>
 <li><a href="https://vreeman.com/meditations/">Providence</a></li>
 <li><a href="https://vreeman.com/stockdale/stoic-warriors-triad">Tranquility, fearlessness and freedom</a></li>
 </ul>
+</section>
+<section>
 <h2>Persons</h2>
 <p>Philosophers, translators, and key figures. <a class="muted" href="persons/index.md">(OKF index)</a></p>
 <ul>
@@ -107,6 +114,8 @@ ul { padding-left: 1.2rem; }</style>
 <li><a href="https://vreeman.com/meditations/">Chrysippus of Soli</a></li>
 <li><a href="https://vreeman.com/stockdale/stoic-warriors-triad">Musonius Rufus</a></li>
 </ul>
+</section>
+<section>
 <h2>Works</h2>
 <p>Primary works, essays, and collections. <a class="muted" href="works/index.md">(OKF index)</a></p>
 <ul>
@@ -124,6 +133,8 @@ ul { padding-left: 1.2rem; }</style>
 <li><a href="https://vreeman.com/stockdale/stoic-warriors-triad">The Stoic Warrior's Triad: Tranquility, Fearlessness and Freedom</a></li>
 <li><a href="https://vreeman.com/stockdale/">James B. Stockdale on Stoicism</a></li>
 </ul>
+</section>
+<section>
 <h2>Seneca's Letters</h2>
 <p>Seneca's Moral Letters to Lucilius. <a class="muted" href="seneca/index.md">(OKF index)</a></p>
 <ul>
@@ -195,6 +206,7 @@ ul { padding-left: 1.2rem; }</style>
 <li><a href="https://vreeman.com/seneca/letter-66">Letter 66: On Various Aspects of Virtue</a></li>
 <li><a href="https://vreeman.com/seneca/letter-90">Letter 90: On the Part Played by Philosophy in the Progress of Man</a></li>
 </ul>
+</section>
 <p class="muted">Generated 2026-06-19. This page and the bundle are produced by <code>tools/okf/build.mjs</code> — do not hand-edit.</p>
 </main>
 </body>

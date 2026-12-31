@@ -26,7 +26,7 @@ export function renderLanding(sections, now) {
     '<title>Open Knowledge Format bundle — Vreeman.com</title>',
     '<meta name="description" content="An Open Knowledge Format (OKF) v0.1 bundle of the Vreeman.com Stoic library, for AI agents and humans.">',
     '<link rel="canonical" href="https://vreeman.com/okf/">',
-    `<style>${SITE_STYLE}\nh2 { margin-top: 2rem; }\nul { padding-left: 1.2rem; }</style>`,
+    `<style>${SITE_STYLE}\n</style>`,
     '</head>',
     '<body>',
     '<main>',
@@ -35,11 +35,13 @@ export function renderLanding(sections, now) {
     '<p class="muted">Machine-readable entry point for agents: <a href="index.md"><code>index.md</code></a> — hand an agent that file and it walks the bundle from there. The links below point to the canonical pages for human reading.</p>',
   ];
   for (const s of sections) {
+    out.push('<section>');
     out.push(`<h2>${esc(s.title)}</h2>`);
     out.push(`<p>${esc(s.description)} <a class="muted" href="${esc(s.dir)}/index.md">(OKF index)</a></p>`);
     out.push('<ul>');
     for (const it of s.items) out.push(`<li><a href="${esc(it.href)}">${esc(it.title)}</a></li>`);
     out.push('</ul>');
+    out.push('</section>');
   }
   out.push(`<p class="muted">Generated ${date}. This page and the bundle are produced by <code>tools/okf/build.mjs</code> — do not hand-edit.</p>`);
   out.push('</main>');

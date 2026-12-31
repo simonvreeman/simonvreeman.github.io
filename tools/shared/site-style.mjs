@@ -6,7 +6,8 @@
 // Tokens only: the homepage's personal chrome (portrait header, rainbow .footer easter egg) is
 // intentionally NOT included — these are data/reference pages.
 //
-// SITE_STYLE is the CSS body (no <style> tags); callers wrap it and may append page-specific rules.
+// SITE_STYLE is the CSS body (no <style> tags); callers wrap it and add no rules of their own, so the
+// pages stay identical in style. entitymap/vocab/v1/index.html is hand-written and carries a copy.
 // Muted text / hairline borders use color-mix against currentColor so they adapt to both themes.
 
 export const SITE_STYLE = `
@@ -46,6 +47,7 @@ body {
   text-rendering: geometricPrecision;
   -webkit-font-smoothing: antialiased;
   -moz-osx-font-smoothing: grayscale;
+  overflow-wrap: break-word;
 }
 main { max-width: 44rem; margin: 5% auto 10%; padding: 0 3%; }
 h1 { text-align: center; }
@@ -61,9 +63,13 @@ a:not(:is(:hover, :focus)) {
 }
 a:active, a:focus, a:hover { color: var(--blue-darker); }
 code { font-family: var(--monospace); font-size: 1rem; }
+h2 code { font-size: inherit; }
 hr { border: 0; border-top: 1px solid var(--gray); height: 0; overflow: visible; }
 dt, summary { font-weight: 700; }
-.muted { color: color-mix(in oklch, currentColor, transparent 35%); font-size: .85em; }
+section { margin: 1.5rem 0; padding-top: 1rem; border-top: 1px solid color-mix(in oklch, currentColor, transparent 80%); }
+ul { margin: .5rem 0; padding-left: 1.2rem; }
+blockquote { margin: .5rem 0; padding-left: 1rem; border-left: 3px solid color-mix(in oklch, currentColor, transparent 70%); }
+.muted, cite { color: color-mix(in oklch, currentColor, transparent 35%); font-size: .85em; }
 @media (prefers-color-scheme: dark) {
   body { background-color: var(--eigengrau); color: var(--white); word-spacing: .05em; }
   a { color: var(--blue-lighter); }
